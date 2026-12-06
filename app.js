@@ -2,8 +2,8 @@
 
 // ponytail: placeholder hex colors — swap all values here for final brand palette
 const COLORS = {
-  'Euthanasia':           '#41ffbb',
-  'Assisted Suicide':     '#2dd7fc',
+  'Euthanasia':           '#2dd7fc',
+  'Assisted Suicide':     '#41ffbb',
   'Refusal of treatment': '#ff85e4',
   'Unclear / in debate':  '#ff8b03',
   'Illegal':              '#363636',
@@ -27,6 +27,7 @@ const LEGISLATION_CATEGORIES = [
 ];
 
 const DOMAIN_ORDER = ['Euthanasia', 'Assisted Suicide', 'Refusal of Treatment'];
+const CURRENT_LEG_TYPES = new Set(['law', 'amendment', 'court ruling', 'none']);
 
 // ---- State ----
 const state = {
@@ -38,6 +39,7 @@ const state = {
 // ---- Globals ----
 let geoData, countriesData, archiveData;
 let geoLayer, countriesLayer, leafletMap;
+let statusPatternsReady = false;
 let rawCounts = {};    // CSV leg_country → count
 let maxRawCount = 1;   // cached for Archive opacity scaling
 const archiveCounts = {}; // GeoJSON subdivision feature name → effective count (own + parent)
@@ -111,10 +113,16 @@ function makeLayerOptions(features) {
 }
 
 function initMap() {
+  if (!window.CARTO_TILE_API_KEY) {
+    throw new Error('Missing CARTO_TILE_API_KEY. Generate config.js before loading the map.');
+  }
+
   leafletMap = L.map('map', { minZoom: 1, maxBoundsViscosity: 1.0 });
 
   // ponytail: CartoDB Positron no-labels — swap URL here for a different tile style
-  L.tileLayer('https://{s}.basemaps.cartocdn.com/light_nolabels/{z}/{x}/{y}{r}.png?key=cb1_4w13_1_149afff733f16a86ba71e55a', {
+  const tileUrl = 'https://{s}.basemaps.cartocdn.com/light_nolabels/{z}/{x}/{y}{r}.png';
+  const tileApiKey = window.CARTO_TILE_API_KEY;
+  L.tileLayer(`${tileUrl}?key=${encodeURIComponent(tileApiKey)}`, {
     attribution:
       '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors' +
       ' © <a href="https://carto.com/attributions">CARTO</a>',
@@ -127,6 +135,8 @@ function initMap() {
 
   leafletMap.fitBounds(geoLayer.getBounds(), { padding: [0, 0] });
   leafletMap.setZoom(leafletMap.getZoom() + 1);
+  statusPatternsReady = addStatusPatterns();
+  refreshMap();
   leafletMap.on('click', clearSelection);
 }
 
@@ -151,8 +161,12 @@ function featureStyle(feature) {
 
   } else {
     // Legislation (default)
-    fillColor = colorFor(category);
-    if (state.hoveredCategory && category !== state.hoveredCategory) {
+    const stripedCategories = stripeCategories(feature.properties.entries_json);
+    const visibleCategories = stripedCategories.length ? stripedCategories : [category];
+    fillColor = stripedCategories.length && statusPatternsReady
+      ? stripePatternFill(stripedCategories)
+      : colorFor(category);
+    if (state.hoveredCategory && !visibleCategories.includes(state.hoveredCategory)) {
       fillColor   = COLORS['no-data'];
       fillOpacity = 0.15;
     }
@@ -240,7 +254,9 @@ function buildHelpPanel() {
 
   if (state.show === 'Legislation') {
     panel.append('p').attr('class', 'help-intro')
-      .text('Colour shows the most permissive status documented. Click a country for the full picture. Please note: The map gets updated quarterly and may not be complete or up-to-date.');
+      .text('Colour shows the most permissive status documented; stripes show multiple legal domains where another documented domain is illegal or unclear. Click a country for the full picture. Please note: The map gets updated quarterly and may not be complete or up-to-date.');
+    panel.append('p').attr('class', 'help-last-updated')
+      .text('Last updated: 6 December 2026');
 
     const defs = panel.append('dl').attr('class', 'help-defs');
     LEGISLATION_DEFS.forEach(({ category, text }) => {
@@ -250,7 +266,10 @@ function buildHelpPanel() {
       defs.append('dd').attr('class', 'help-desc').text(text);
     });
   } else {
-    panel.text(HELP_TEXT[state.show] || '');
+    panel.append('p').attr('class', 'help-intro')
+      .text(HELP_TEXT[state.show] || '');
+    panel.append('p').attr('class', 'help-last-updated')
+      .text('Last updated: 6 December 2026');
   }
 }
 
@@ -336,12 +355,58 @@ function clearSelection() {
 // Returns the current legal status (0/1/2) for a domain's entry list.
 function currentDomainStatus(entries) {
   if (!entries?.length) return null;
-  const nonProposal = entries.filter(e => e.leg_type !== 'proposal' && e.year != null);
-  if (nonProposal.length) {
-    return nonProposal.reduce((a, b) => (a.year >= b.year ? a : b)).status;
+  const currentEntries = entries.filter(e => CURRENT_LEG_TYPES.has(e.leg_type) && e.year != null);
+  if (currentEntries.length) {
+    return currentEntries.reduce((a, b) => (a.year >= b.year ? a : b)).status;
   }
-  const undated = entries.find(e => e.leg_type !== 'proposal' && e.year == null && e.status != null);
+  const undated = entries.find(e => CURRENT_LEG_TYPES.has(e.leg_type) && e.year == null && e.status != null);
   return undated?.status ?? null;
+}
+
+function stripeCategories(entriesJson) {
+  const statuses = DOMAIN_ORDER.map(domain => currentDomainStatus(entriesJson?.[domain]));
+  const legalCategories = statuses
+    .map((status, index) => status === 1 ? DOMAIN_TO_CATEGORY[DOMAIN_ORDER[index]] : null)
+    .filter(Boolean);
+  return legalCategories.length > 1 && statuses.some(status => status != null && status !== 1)
+    ? legalCategories
+    : [];
+}
+
+function stripePatternFill(categories) {
+  const indexes = DOMAIN_ORDER
+    .map((domain, index) => categories.includes(DOMAIN_TO_CATEGORY[domain]) ? index : null)
+    .filter(index => index !== null);
+  return `url(#legal-stripes-${indexes.join('-')})`;
+}
+
+function addStatusPatterns() {
+  const path = geoLayer.getLayers().map(layer => layer.getElement()).find(Boolean);
+  const svg = path?.ownerSVGElement;
+  if (!svg) return false;
+
+  const defs = d3.select(svg).append('defs');
+  for (let mask = 1; mask < (1 << DOMAIN_ORDER.length); mask++) {
+    const indexes = DOMAIN_ORDER.map((_, index) => index)
+      .filter(index => mask & (1 << index));
+    if (indexes.length < 2) continue;
+
+    const width = indexes.length * 5;
+    const pattern = defs.append('pattern')
+      .attr('id', `legal-stripes-${indexes.join('-')}`)
+      .attr('patternUnits', 'userSpaceOnUse')
+      .attr('width', width)
+      .attr('height', 5);
+    indexes.forEach(index => {
+      const domain = DOMAIN_ORDER[index];
+      pattern.append('rect')
+        .attr('x', indexes.indexOf(index) * 5)
+        .attr('width', 5)
+        .attr('height', 5)
+        .attr('fill', colorFor(DOMAIN_TO_CATEGORY[domain]));
+    });
+  }
+  return true;
 }
 
 const STATUS_LABEL = { 1: 'Legal', 0: 'Illegal', 2: 'Unclear' };
@@ -378,7 +443,8 @@ function showInfoPanel(feature) {
     const section = panel.append('div').attr('class', 'info-domain');
     const domainHeader = section.append('div').attr('class', 'info-domain-header');
     domainHeader.append('h3').attr('class', 'info-domain-heading')
-      .style('color', domainColor)
+      .style('background', domainColor)
+      .style('color', badgeTextColor(domainColor))
       .text(domain);
     if (status != null) {
       const badgeBg = STATUS_BG[status] ?? domainColor;

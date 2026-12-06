@@ -11,7 +11,7 @@
       "United States",
       "Canada"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_life-after-by-reid-davenport/life-after-bouvia-legal-team.png",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_life-after-by-reid-davenport/life-after-bouvia-legal-team.png",
     "url": "https://assistedlab.ch/visual/life-after-by-reid-davenport"
   },
   {
@@ -26,7 +26,7 @@
       "United Kingdom",
       "Canada"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_better-off-dead/lizcarr.jpg",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_better-off-dead/lizcarr.jpg",
     "url": "https://assistedlab.ch/visual/better-off-dead"
   },
   {
@@ -40,7 +40,7 @@
     "countries": [
       "India"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_bhangaar-obsolete-by-sumira-roy/29-sept-2023_film-still-couple-_balcony.png",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_bhangaar-obsolete-by-sumira-roy/29-sept-2023_film-still-couple-_balcony.png",
     "url": "https://assistedlab.ch/visual/bhangaar-obsolete-by-sumira-roy"
   },
   {
@@ -54,7 +54,7 @@
     "countries": [
       "Colombia"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_del-otro-lado-del-jardin-by-daniel-posada/aria-ai-20250129.jpg",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_del-otro-lado-del-jardin-by-daniel-posada/aria-ai-20250129.jpg",
     "url": "https://assistedlab.ch/visual/del-otro-lado-del-jardin-by-daniel-posada"
   },
   {
@@ -68,7 +68,7 @@
     "countries": [
       "Spain"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/1_textual/0_deseenme-un-buen-viaje/montaner-gina_carlos-madrid_80s.jpeg",
+    "thumbnail": "../_data/_backend-extract/content/1_textual/0_deseenme-un-buen-viaje/montaner-gina_carlos-madrid_80s.jpeg",
     "url": "https://assistedlab.ch/textual/deseenme-un-buen-viaje"
   },
   {
@@ -82,7 +82,7 @@
     "countries": [
       "United Kingdom"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/1_textual/0_intervals/intervals-front-cover.jpg",
+    "thumbnail": "../_data/_backend-extract/content/1_textual/0_intervals/intervals-front-cover.jpg",
     "url": "https://assistedlab.ch/textual/intervals"
   },
   {
@@ -98,7 +98,7 @@
       "Spain",
       "Brazil"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_sonhar-com-leoes/rousseau-1897-la_bohe-mienne_endormie.jpeg",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_sonhar-com-leoes/rousseau-1897-la_bohe-mienne_endormie.jpeg",
     "url": "https://assistedlab.ch/visual/sonhar-com-leoes"
   },
   {
@@ -112,7 +112,7 @@
     "countries": [
       "United States"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_the-room-next-door/the-room-next-door.jpg",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_the-room-next-door/the-room-next-door.jpg",
     "url": "https://assistedlab.ch/visual/the-room-next-door"
   },
   {
@@ -126,7 +126,7 @@
     "countries": [
       "United Kingdom"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_truelove/geograph-2774687-by-chris-talbot.jpg",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_truelove/geograph-2774687-by-chris-talbot.jpg",
     "url": "https://assistedlab.ch/visual/truelove"
   },
   {
@@ -140,7 +140,7 @@
     "countries": [
       "Netherlands"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_witte-flits/geert-bonstra.png",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_witte-flits/geert-bonstra.png",
     "url": "https://assistedlab.ch/visual/witte-flits"
   },
   {
@@ -155,7 +155,7 @@
       "Brazil",
       "Switzerland"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/1_textual/0_goodbye-letter/cerchiaro-2017-cicero.jpg",
+    "thumbnail": "../_data/_backend-extract/content/1_textual/0_goodbye-letter/cerchiaro-2017-cicero.jpg",
     "url": "https://assistedlab.ch/textual/goodbye-letter"
   },
   {
@@ -169,7 +169,7 @@
     "countries": [
       "Peru"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/1_textual/0_the-last-words-of-maria-benito/aria-ai-20250411-benito-last_words.jpg",
+    "thumbnail": "../_data/_backend-extract/content/1_textual/0_the-last-words-of-maria-benito/aria-ai-20250411-benito-last_words.jpg",
     "url": "https://assistedlab.ch/textual/the-last-words-of-maria-benito"
   },
   {
@@ -183,7 +183,7 @@
     "countries": [
       "Canada"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/1_textual/0_a-good-death/three-dancers-in-ukrainian-dress.jpg",
+    "thumbnail": "../_data/_backend-extract/content/1_textual/0_a-good-death/three-dancers-in-ukrainian-dress.jpg",
     "url": "https://assistedlab.ch/textual/a-good-death"
   },
   {
@@ -197,7 +197,7 @@
     "countries": [
       "Peru"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/1_textual/0_cien-cuyes/aria-ai-20250502-martita.jpg",
+    "thumbnail": "../_data/_backend-extract/content/1_textual/0_cien-cuyes/aria-ai-20250502-martita.jpg",
     "url": "https://assistedlab.ch/textual/cien-cuyes"
   },
   {
@@ -211,7 +211,7 @@
     "countries": [
       "Germany"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/1_textual/0_ein-mann-seiner-zeit-by-roswitha-quadflieg/bild-quadflieg.jpg",
+    "thumbnail": "../_data/_backend-extract/content/1_textual/0_ein-mann-seiner-zeit-by-roswitha-quadflieg/bild-quadflieg.jpg",
     "url": "https://assistedlab.ch/textual/ein-mann-seiner-zeit-by-roswitha-quadflieg"
   },
   {
@@ -225,7 +225,7 @@
     "countries": [
       "Canada"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_is-it-too-easy-to-die-in-canada/screenshot-from-doc.png",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_is-it-too-easy-to-die-in-canada/screenshot-from-doc.png",
     "url": "https://assistedlab.ch/visual/is-it-too-easy-to-die-in-canada"
   },
   {
@@ -240,7 +240,7 @@
       "Argentina",
       "Spain"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/1_textual/0_mala-carne/aria-ai-20250513-que_quiso_decir.jpg",
+    "thumbnail": "../_data/_backend-extract/content/1_textual/0_mala-carne/aria-ai-20250513-que_quiso_decir.jpg",
     "url": "https://assistedlab.ch/textual/mala-carne"
   },
   {
@@ -254,7 +254,7 @@
     "countries": [
       "Belgium"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_marieke-addicted-to-life-by-pola-rapaport/cristo_redentor.jpg",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_marieke-addicted-to-life-by-pola-rapaport/cristo_redentor.jpg",
     "url": "https://assistedlab.ch/visual/marieke-addicted-to-life-by-pola-rapaport"
   },
   {
@@ -268,7 +268,7 @@
     "countries": [
       "Canada"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_the-leave-taking/the-leave-taking-ruth-steinberg-photographs_-www.ruthsteinbergphotographs.com.png",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_the-leave-taking/the-leave-taking-ruth-steinberg-photographs_-www.ruthsteinbergphotographs.com.png",
     "url": "https://assistedlab.ch/visual/the-leave-taking"
   },
   {
@@ -282,7 +282,7 @@
     "countries": [
       "Canada"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/1_textual/0_when-my-doctor-offered-to-help-me-take-my-life/vanitas-still-life-min.jpeg",
+    "thumbnail": "../_data/_backend-extract/content/1_textual/0_when-my-doctor-offered-to-help-me-take-my-life/vanitas-still-life-min.jpeg",
     "url": "https://assistedlab.ch/textual/when-my-doctor-offered-to-help-me-take-my-life"
   },
   {
@@ -296,7 +296,7 @@
     "countries": [
       "Canada"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_all-is-beauty-the-most-beautiful-exit/picture1.png",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_all-is-beauty-the-most-beautiful-exit/picture1.png",
     "url": "https://assistedlab.ch/visual/all-is-beauty-the-most-beautiful-exit"
   },
   {
@@ -310,7 +310,7 @@
     "countries": [
       "New Zealand"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_esther-s-story/pexels-lucasandrade-20340269.jpg",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_esther-s-story/pexels-lucasandrade-20340269.jpg",
     "url": "https://assistedlab.ch/visual/esther-s-story"
   },
   {
@@ -325,7 +325,7 @@
       "United States",
       "Switzerland"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/1_textual/0_in-love-a-memoir-of-love-and-loss/zurich-scenery-by-quasuo.jpg",
+    "thumbnail": "../_data/_backend-extract/content/1_textual/0_in-love-a-memoir-of-love-and-loss/zurich-scenery-by-quasuo.jpg",
     "url": "https://assistedlab.ch/textual/in-love-a-memoir-of-love-and-loss"
   },
   {
@@ -339,7 +339,7 @@
     "countries": [
       "United States"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_last-flight-home/screenshot-2023-12-18-at-11.28.25-am.png",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_last-flight-home/screenshot-2023-12-18-at-11.28.25-am.png",
     "url": "https://assistedlab.ch/visual/last-flight-home"
   },
   {
@@ -353,7 +353,7 @@
     "countries": [
       "Canada"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_maid-in-canada/calgary-downtown-skyline-by-msvg_-maid-in-canada.jpg",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_maid-in-canada/calgary-downtown-skyline-by-msvg_-maid-in-canada.jpg",
     "url": "https://assistedlab.ch/visual/maid-in-canada"
   },
   {
@@ -367,7 +367,7 @@
     "countries": [
       "Canada"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/1_textual/0_obituary-of-sathya-dhara-kovac/kovac_image_v1.jpg",
+    "thumbnail": "../_data/_backend-extract/content/1_textual/0_obituary-of-sathya-dhara-kovac/kovac_image_v1.jpg",
     "url": "https://assistedlab.ch/textual/obituary-of-sathya-dhara-kovac"
   },
   {
@@ -381,7 +381,7 @@
     "countries": [
       "Japan"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_plan-75/picture_plan75_ai.png",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_plan-75/picture_plan75_ai.png",
     "url": "https://assistedlab.ch/visual/plan-75"
   },
   {
@@ -395,7 +395,7 @@
     "countries": [
       "Canada"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/1_textual/0_the-last-doctor-lessons-in-living-from-the-front-lines-of-medical-assistance-in-dying/image-the-last-doctor.jpg",
+    "thumbnail": "../_data/_backend-extract/content/1_textual/0_the-last-doctor-lessons-in-living-from-the-front-lines-of-medical-assistance-in-dying/image-the-last-doctor.jpg",
     "url": "https://assistedlab.ch/textual/the-last-doctor-lessons-in-living-from-the-front-lines-of-medical-assistance-in-dying"
   },
   {
@@ -409,7 +409,7 @@
     "countries": [
       "Canada"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/1_textual/0_this-is-assisted-dying/41432796971_edfe000f48_o.jpg",
+    "thumbnail": "../_data/_backend-extract/content/1_textual/0_this-is-assisted-dying/41432796971_edfe000f48_o.jpg",
     "url": "https://assistedlab.ch/textual/this-is-assisted-dying"
   },
   {
@@ -423,7 +423,7 @@
     "countries": [
       "Ecuador"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/1_textual/0_ti-si-what-ti-si/roldan-2024-en_su_habitacion_junto_a_sus_amigas-ig.jpg",
+    "thumbnail": "../_data/_backend-extract/content/1_textual/0_ti-si-what-ti-si/roldan-2024-en_su_habitacion_junto_a_sus_amigas-ig.jpg",
     "url": "https://assistedlab.ch/textual/ti-si-what-ti-si"
   },
   {
@@ -437,7 +437,7 @@
     "countries": [
       "France"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_un-beau-matin/picture1.jpg",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_un-beau-matin/picture1.jpg",
     "url": "https://assistedlab.ch/visual/un-beau-matin"
   },
   {
@@ -451,7 +451,7 @@
     "countries": [
       "Canada"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_sophia-s-video-statement/warrnambool-city-council_wheelchair-accessible.jpg",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_sophia-s-video-statement/warrnambool-city-council_wheelchair-accessible.jpg",
     "url": "https://assistedlab.ch/visual/sophia-s-video-statement"
   },
   {
@@ -465,7 +465,7 @@
     "countries": [
       "Canada"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/1_textual/0_bill-c7-an-overview-of-available-help/picture1.png",
+    "thumbnail": "../_data/_backend-extract/content/1_textual/0_bill-c7-an-overview-of-available-help/picture1.png",
     "url": "https://assistedlab.ch/textual/bill-c7-an-overview-of-available-help"
   },
   {
@@ -479,7 +479,7 @@
     "countries": [
       "Uruguay"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/1_textual/0_hace-un-ano-murio-mi-padre/strudwick-1885-a_golden_thread.jpg",
+    "thumbnail": "../_data/_backend-extract/content/1_textual/0_hace-un-ano-murio-mi-padre/strudwick-1885-a_golden_thread.jpg",
     "url": "https://assistedlab.ch/textual/hace-un-ano-murio-mi-padre"
   },
   {
@@ -493,7 +493,7 @@
     "countries": [
       "Belgium"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_les-mots-de-la-fin/52449611517_7b5a51eaef_o.jpg",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_les-mots-de-la-fin/52449611517_7b5a51eaef_o.jpg",
     "url": "https://assistedlab.ch/visual/les-mots-de-la-fin"
   },
   {
@@ -507,7 +507,7 @@
     "countries": [
       "Portugal"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_o-sentido-da-vida/screenshot-2024-02-16-at-10.26.10pm.png",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_o-sentido-da-vida/screenshot-2024-02-16-at-10.26.10pm.png",
     "url": "https://assistedlab.ch/visual/o-sentido-da-vida"
   },
   {
@@ -522,7 +522,7 @@
       "France",
       "Switzerland"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_tout-s-est-bien-passe/natural-switzerland.jpg",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_tout-s-est-bien-passe/natural-switzerland.jpg",
     "url": "https://assistedlab.ch/visual/tout-s-est-bien-passe"
   },
   {
@@ -536,7 +536,7 @@
     "countries": [
       "Italy"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/1_textual/0_trascolorare/caravaggio-c1600-vocazione_di_san_matteo-det.jpg",
+    "thumbnail": "../_data/_backend-extract/content/1_textual/0_trascolorare/caravaggio-c1600-vocazione_di_san_matteo-det.jpg",
     "url": "https://assistedlab.ch/textual/trascolorare"
   },
   {
@@ -550,7 +550,7 @@
     "countries": [
       "Colombia"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_noticias-caracol-interview/sepulveda-20220122-eespectador-ncaracol.jpg",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_noticias-caracol-interview/sepulveda-20220122-eespectador-ncaracol.jpg",
     "url": "https://assistedlab.ch/visual/noticias-caracol-interview"
   },
   {
@@ -564,7 +564,7 @@
     "countries": [
       "Belgium"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_all-of-us-by-willem-wallyn/untitled-artwork-generated-based-on-photography-all-of-us-by-elic-de-mildt.png",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_all-of-us-by-willem-wallyn/untitled-artwork-generated-based-on-photography-all-of-us-by-elic-de-mildt.png",
     "url": "https://assistedlab.ch/visual/all-of-us-by-willem-wallyn"
   },
   {
@@ -578,7 +578,7 @@
     "countries": [
       "Germany"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_gott-von-ferdinand-von-schirach/an-empty-ethics-council.jpg",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_gott-von-ferdinand-von-schirach/an-empty-ethics-council.jpg",
     "url": "https://assistedlab.ch/visual/gott-von-ferdinand-von-schirach"
   },
   {
@@ -592,7 +592,7 @@
     "countries": [
       "Germany"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/4_performative/0_gott-ein-theaterstuck/meeting-of-an-ethics-council-on-a-theatre-stage.jpg",
+    "thumbnail": "../_data/_backend-extract/content/4_performative/0_gott-ein-theaterstuck/meeting-of-an-ethics-council-on-a-theatre-stage.jpg",
     "url": "https://assistedlab.ch/performative/gott-ein-theaterstuck"
   },
   {
@@ -606,7 +606,7 @@
     "countries": [
       "Switzerland"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/1_textual/0_muttertag/adobestock_550676106.jpeg",
+    "thumbnail": "../_data/_backend-extract/content/1_textual/0_muttertag/adobestock_550676106.jpeg",
     "url": "https://assistedlab.ch/textual/muttertag"
   },
   {
@@ -620,7 +620,7 @@
     "countries": [
       "United Kingdom"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_supernova/picture1.jpg",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_supernova/picture1.jpg",
     "url": "https://assistedlab.ch/visual/supernova"
   },
   {
@@ -634,7 +634,7 @@
     "countries": [
       "Russia"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/1_textual/0_alisa-pokupaet-smert/adobestock_677926942.jpeg",
+    "thumbnail": "../_data/_backend-extract/content/1_textual/0_alisa-pokupaet-smert/adobestock_677926942.jpeg",
     "url": "https://assistedlab.ch/textual/alisa-pokupaet-smert"
   },
   {
@@ -648,7 +648,7 @@
     "countries": [
       "Canada"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_audrey-parker-s-last-message-to-canadians/screenshot-2024-01-21-at-4.52.08pm.png",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_audrey-parker-s-last-message-to-canadians/screenshot-2024-01-21-at-4.52.08pm.png",
     "url": "https://assistedlab.ch/visual/audrey-parker-s-last-message-to-canadians"
   },
   {
@@ -662,7 +662,7 @@
     "countries": [
       "United States"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_blackbird/picture1.png",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_blackbird/picture1.png",
     "url": "https://assistedlab.ch/visual/blackbird"
   },
   {
@@ -677,7 +677,7 @@
       "Spain",
       "Argentina"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/4_performative/0_celebrare-mi-muerte/forain-1927-court_scene.jpg",
+    "thumbnail": "../_data/_backend-extract/content/4_performative/0_celebrare-mi-muerte/forain-1927-court_scene.jpg",
     "url": "https://assistedlab.ch/performative/celebrare-mi-muerte"
   },
   {
@@ -691,7 +691,7 @@
     "countries": [
       "United States"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_this-is-cancer-in-the-end/img_4451.jpg",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_this-is-cancer-in-the-end/img_4451.jpg",
     "url": "https://assistedlab.ch/visual/this-is-cancer-in-the-end"
   },
   {
@@ -705,7 +705,7 @@
     "countries": [
       "Canada"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_une-autre-histoire/vue_aerienne_-_riviere_portneuf_et_fleuve_saint-laurent.jpeg",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_une-autre-histoire/vue_aerienne_-_riviere_portneuf_et_fleuve_saint-laurent.jpeg",
     "url": "https://assistedlab.ch/visual/une-autre-histoire"
   },
   {
@@ -719,7 +719,7 @@
     "countries": [
       "Netherlands"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_t-is-goed-zo/komargorod_pond_2013_g3.jpg",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_t-is-goed-zo/komargorod_pond_2013_g3.jpg",
     "url": "https://assistedlab.ch/visual/t-is-goed-zo"
   },
   {
@@ -733,7 +733,7 @@
     "countries": [
       "Switzerland"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/1_textual/0_die-fliegengottin/schertenleib-2.jpg",
+    "thumbnail": "../_data/_backend-extract/content/1_textual/0_die-fliegengottin/schertenleib-2.jpg",
     "url": "https://assistedlab.ch/textual/die-fliegengottin"
   },
   {
@@ -747,7 +747,7 @@
     "countries": [
       "Switzerland"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/1_textual/0_die-gluckssucherin-warum-margrit-schappi-einen-lebensratgeber-schrieb-und-trotzdem-den-freitod-wahlte/ackeret.jpg",
+    "thumbnail": "../_data/_backend-extract/content/1_textual/0_die-gluckssucherin-warum-margrit-schappi-einen-lebensratgeber-schrieb-und-trotzdem-den-freitod-wahlte/ackeret.jpg",
     "url": "https://assistedlab.ch/textual/die-gluckssucherin-warum-margrit-schappi-einen-lebensratgeber-schrieb-und-trotzdem-den-freitod-wahlte"
   },
   {
@@ -759,7 +759,7 @@
     "year": 2018,
     "status_context": null,
     "countries": [],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_october/rminedaisy-4xclt0sbnec-unsplash-2.jpg",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_october/rminedaisy-4xclt0sbnec-unsplash-2.jpg",
     "url": "https://assistedlab.ch/visual/october"
   },
   {
@@ -773,7 +773,7 @@
     "countries": [
       "Canada"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/3_audio/0_roger-foley-s-audio-recordings/foley_image.jpg",
+    "thumbnail": "../_data/_backend-extract/content/3_audio/0_roger-foley-s-audio-recordings/foley_image.jpg",
     "url": "https://assistedlab.ch/audio/roger-foley-s-audio-recordings"
   },
   {
@@ -788,7 +788,7 @@
       "Taiwan",
       "Switzerland"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/1_textual/0_facebook-posts-and-livestreams-by-fu-ta-jen-and-fu-chun-hao/facebook.jpg",
+    "thumbnail": "../_data/_backend-extract/content/1_textual/0_facebook-posts-and-livestreams-by-fu-ta-jen-and-fu-chun-hao/facebook.jpg",
     "url": "https://assistedlab.ch/textual/facebook-posts-and-livestreams-by-fu-ta-jen-and-fu-chun-hao"
   },
   {
@@ -802,7 +802,7 @@
     "countries": [
       "Australia"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/1_textual/0_after/a-fashion-model-standing-against-tree-trunk-poses-for-a-photo-bf9e52.jpg",
+    "thumbnail": "../_data/_backend-extract/content/1_textual/0_after/a-fashion-model-standing-against-tree-trunk-poses-for-a-photo-bf9e52.jpg",
     "url": "https://assistedlab.ch/textual/after"
   },
   {
@@ -816,7 +816,7 @@
     "countries": [
       "Canada"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/1_textual/0_at-his-own-wake-celebrating-life-and-the-gift-of-death/35721586064_ed51c90205_o.jpg",
+    "thumbnail": "../_data/_backend-extract/content/1_textual/0_at-his-own-wake-celebrating-life-and-the-gift-of-death/35721586064_ed51c90205_o.jpg",
     "url": "https://assistedlab.ch/textual/at-his-own-wake-celebrating-life-and-the-gift-of-death"
   },
   {
@@ -830,7 +830,7 @@
     "countries": [
       "Australia"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_fade-to-black-by-jeremy-ervine/1024px-australian_senate_committee_hearing_2008.jpg",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_fade-to-black-by-jeremy-ervine/1024px-australian_senate_committee_hearing_2008.jpg",
     "url": "https://assistedlab.ch/visual/fade-to-black-by-jeremy-ervine"
   },
   {
@@ -845,7 +845,7 @@
       "France",
       "Belgium"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/1_textual/0_le-tout-dernier-ete/anne-bert.jpg",
+    "thumbnail": "../_data/_backend-extract/content/1_textual/0_le-tout-dernier-ete/anne-bert.jpg",
     "url": "https://assistedlab.ch/textual/le-tout-dernier-ete"
   },
   {
@@ -859,7 +859,7 @@
     "countries": [
       "Brazil"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/1_textual/0_o-ultimo-abraco/aria-ai-20250309-brandalise.jpg",
+    "thumbnail": "../_data/_backend-extract/content/1_textual/0_o-ultimo-abraco/aria-ai-20250309-brandalise.jpg",
     "url": "https://assistedlab.ch/textual/o-ultimo-abraco"
   },
   {
@@ -873,7 +873,7 @@
     "countries": [
       "Switzerland"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/4_performative/0_the-sarco-by-philip-nitschke/sarco-image.jpg",
+    "thumbnail": "../_data/_backend-extract/content/4_performative/0_the-sarco-by-philip-nitschke/sarco-image.jpg",
     "url": "https://assistedlab.ch/performative/the-sarco-by-philip-nitschke"
   },
   {
@@ -887,7 +887,7 @@
     "countries": [
       "Australia"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_the-mother-situation/5147482972_84dcde0230_k.jpg",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_the-mother-situation/5147482972_84dcde0230_k.jpg",
     "url": "https://assistedlab.ch/visual/the-mother-situation"
   },
   {
@@ -901,7 +901,7 @@
     "countries": [
       "Canada"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/1_textual/0_by-the-time-your-read-this-i-ll-be-dead-by-john-hofsess/toronto_al_purdy_memorial_01.jpg",
+    "thumbnail": "../_data/_backend-extract/content/1_textual/0_by-the-time-your-read-this-i-ll-be-dead-by-john-hofsess/toronto_al_purdy_memorial_01.jpg",
     "url": "https://assistedlab.ch/textual/by-the-time-your-read-this-i-ll-be-dead-by-john-hofsess"
   },
   {
@@ -916,7 +916,7 @@
       "Germany",
       "Switzerland"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_die-letzte-reise/baxmeyer.jpg",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_die-letzte-reise/baxmeyer.jpg",
     "url": "https://assistedlab.ch/visual/die-letzte-reise"
   },
   {
@@ -930,7 +930,7 @@
     "countries": [
       "Australia"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/1_textual/0_dying-a-memoir/4206463498_cf0a1e421c_k.jpg",
+    "thumbnail": "../_data/_backend-extract/content/1_textual/0_dying-a-memoir/4206463498_cf0a1e421c_k.jpg",
     "url": "https://assistedlab.ch/textual/dying-a-memoir"
   },
   {
@@ -944,7 +944,7 @@
     "countries": [
       "United Kingdom"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_how-to-die-simon-s-choice/swiss-air-431942_1920.jpg",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_how-to-die-simon-s-choice/swiss-air-431942_1920.jpg",
     "url": "https://assistedlab.ch/visual/how-to-die-simon-s-choice"
   },
   {
@@ -958,7 +958,7 @@
     "countries": [
       "Brazil"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_justica/aria-ai-20250317-dias.jpg",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_justica/aria-ai-20250317-dias.jpg",
     "url": "https://assistedlab.ch/visual/justica"
   },
   {
@@ -972,7 +972,7 @@
     "countries": [
       "New Zealand"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/1_textual/0_lecretia-s-choice/wellington_high_court_2015.jpg",
+    "thumbnail": "../_data/_backend-extract/content/1_textual/0_lecretia-s-choice/wellington_high_court_2015.jpg",
     "url": "https://assistedlab.ch/textual/lecretia-s-choice"
   },
   {
@@ -986,7 +986,7 @@
     "countries": [
       "Netherlands"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_levenseindekliniek/levenseindekliniek.jpg",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_levenseindekliniek/levenseindekliniek.jpg",
     "url": "https://assistedlab.ch/visual/levenseindekliniek"
   },
   {
@@ -1001,7 +1001,7 @@
       "United Kingdom",
       "Switzerland"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_me-before-you/640px-me_before_you.jpg",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_me-before-you/640px-me_before_you.jpg",
     "url": "https://assistedlab.ch/visual/me-before-you"
   },
   {
@@ -1015,7 +1015,7 @@
     "countries": [
       "Switzerland"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/1_textual/0_suissid/suissid.jpg",
+    "thumbnail": "../_data/_backend-extract/content/1_textual/0_suissid/suissid.jpg",
     "url": "https://assistedlab.ch/textual/suissid"
   },
   {
@@ -1029,7 +1029,7 @@
     "countries": [
       "Canada"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_the-death-debate/death-debate-photo-paul-shannon-public-domain.jpg",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_the-death-debate/death-debate-photo-paul-shannon-public-domain.jpg",
     "url": "https://assistedlab.ch/visual/the-death-debate"
   },
   {
@@ -1043,7 +1043,7 @@
     "countries": [
       "Australia"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/1_textual/0_the-easy-way-out/royal._hosp.jpg",
+    "thumbnail": "../_data/_backend-extract/content/1_textual/0_the-easy-way-out/royal._hosp.jpg",
     "url": "https://assistedlab.ch/textual/the-easy-way-out"
   },
   {
@@ -1059,7 +1059,7 @@
       "Ecuador",
       "Venezuela"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_translucido/hectonichus-2009-danaus_plexippus_chrysalis.jpg",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_translucido/hectonichus-2009-danaus_plexippus_chrysalis.jpg",
     "url": "https://assistedlab.ch/visual/translucido"
   },
   {
@@ -1073,7 +1073,7 @@
     "countries": [
       "United States"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/1_textual/0_wild-and-precious-life-a-mother-s-love-by-deborah-ziegler/california_state_capitol_from_capitol_mall_-_sacramento_-26429122855.jpg",
+    "thumbnail": "../_data/_backend-extract/content/1_textual/0_wild-and-precious-life-a-mother-s-love-by-deborah-ziegler/california_state_capitol_from_capitol_mall_-_sacramento_-26429122855.jpg",
     "url": "https://assistedlab.ch/textual/wild-and-precious-life-a-mother-s-love-by-deborah-ziegler"
   },
   {
@@ -1087,7 +1087,7 @@
     "countries": [
       "New Zealand"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_gina/bed-in-a-dark-room.png",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_gina/bed-in-a-dark-room.png",
     "url": "https://assistedlab.ch/visual/gina"
   },
   {
@@ -1101,7 +1101,7 @@
     "countries": [
       "Canada"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/3_audio/0_in-the-presence-of-a-spoon/karin-wells-blog-headline.jpeg",
+    "thumbnail": "../_data/_backend-extract/content/3_audio/0_in-the-presence-of-a-spoon/karin-wells-blog-headline.jpeg",
     "url": "https://assistedlab.ch/audio/in-the-presence-of-a-spoon"
   },
   {
@@ -1115,7 +1115,7 @@
     "countries": [
       "Australia"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_last-cab-to-darwin/outback-7529972_1280.jpg",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_last-cab-to-darwin/outback-7529972_1280.jpg",
     "url": "https://assistedlab.ch/visual/last-cab-to-darwin"
   },
   {
@@ -1129,7 +1129,7 @@
     "countries": [
       "France"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/1_textual/0_ma-verite-sur-l-affaire-vincent-lambert-by-eric-kariger/cedh_affaire_vincent_lambert_strasbourg_5_juin_2015-1.jpg",
+    "thumbnail": "../_data/_backend-extract/content/1_textual/0_ma-verite-sur-l-affaire-vincent-lambert-by-eric-kariger/cedh_affaire_vincent_lambert_strasbourg_5_juin_2015-1.jpg",
     "url": "https://assistedlab.ch/textual/ma-verite-sur-l-affaire-vincent-lambert-by-eric-kariger"
   },
   {
@@ -1143,7 +1143,7 @@
     "countries": [
       "Netherlands"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/1_textual/0_winter-in-gloster-huis-by-vonne-van-der-meer/cover.jpg",
+    "thumbnail": "../_data/_backend-extract/content/1_textual/0_winter-in-gloster-huis-by-vonne-van-der-meer/cover.jpg",
     "url": "https://assistedlab.ch/textual/winter-in-gloster-huis-by-vonne-van-der-meer"
   },
   {
@@ -1157,7 +1157,7 @@
     "countries": [
       "Canada"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/1_textual/0_dead-at-noon/picture_cmg.png",
+    "thumbnail": "../_data/_backend-extract/content/1_textual/0_dead-at-noon/picture_cmg.png",
     "url": "https://assistedlab.ch/textual/dead-at-noon"
   },
   {
@@ -1171,7 +1171,7 @@
     "countries": [
       "Netherlands"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_moeders-springen-niet-van-flats-by-elena-lindemans/muntflats_heerenveen.jpg",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_moeders-springen-niet-van-flats-by-elena-lindemans/muntflats_heerenveen.jpg",
     "url": "https://assistedlab.ch/visual/moeders-springen-niet-van-flats-by-elena-lindemans"
   },
   {
@@ -1185,7 +1185,7 @@
     "countries": [
       "United States"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_the-brittany-maynard-story-by-brittany-maynard/brittany-and-charley.jpg",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_the-brittany-maynard-story-by-brittany-maynard/brittany-and-charley.jpg",
     "url": "https://assistedlab.ch/visual/the-brittany-maynard-story-by-brittany-maynard"
   },
   {
@@ -1200,7 +1200,7 @@
       "Germany",
       "Switzerland"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/1_textual/0_arbeit-und-struktur/herrndorf-kreuz_nordufer_herrndorf.jpg",
+    "thumbnail": "../_data/_backend-extract/content/1_textual/0_arbeit-und-struktur/herrndorf-kreuz_nordufer_herrndorf.jpg",
     "url": "https://assistedlab.ch/textual/arbeit-und-struktur"
   },
   {
@@ -1214,7 +1214,7 @@
     "countries": [
       "Canada"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_donald-low-s-plea-for-assisted-suicide/road.jpg",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_donald-low-s-plea-for-assisted-suicide/road.jpg",
     "url": "https://assistedlab.ch/visual/donald-low-s-plea-for-assisted-suicide"
   },
   {
@@ -1228,7 +1228,7 @@
     "countries": [
       "Italy"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_miele/palazzo_don.jpg",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_miele/palazzo_don.jpg",
     "url": "https://assistedlab.ch/visual/miele"
   },
   {
@@ -1242,7 +1242,7 @@
     "countries": [
       "France"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_amour/amour.jpg",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_amour/amour.jpg",
     "url": "https://assistedlab.ch/visual/amour"
   },
   {
@@ -1256,7 +1256,7 @@
     "countries": [
       "Netherlands"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_de-goede-dood-by-wannie-de-wijn/carl_schurz_playing_the_piano_for_president_hayes_and_his_family.jpg",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_de-goede-dood-by-wannie-de-wijn/carl_schurz_playing_the_piano_for_president_hayes_and_his_family.jpg",
     "url": "https://assistedlab.ch/visual/de-goede-dood-by-wannie-de-wijn"
   },
   {
@@ -1271,7 +1271,7 @@
       "France",
       "Switzerland"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_quelques-heures-de-printemps/quelques-heures-de-printemps.png",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_quelques-heures-de-printemps/quelques-heures-de-printemps.png",
     "url": "https://assistedlab.ch/visual/quelques-heures-de-printemps"
   },
   {
@@ -1285,7 +1285,7 @@
     "countries": [
       "Canada"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_the-life-and-death-of-gloria-taylor/scc-building.jpg",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_the-life-and-death-of-gloria-taylor/scc-building.jpg",
     "url": "https://assistedlab.ch/visual/the-life-and-death-of-gloria-taylor"
   },
   {
@@ -1299,7 +1299,7 @@
     "countries": [
       "Belgium"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_tot-altijd-by-nic-balthazar/tod-altijd-bild.png",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_tot-altijd-by-nic-balthazar/tod-altijd-bild.png",
     "url": "https://assistedlab.ch/visual/tot-altijd-by-nic-balthazar"
   },
   {
@@ -1313,7 +1313,7 @@
     "countries": [
       "Belgium"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_epilogue-by-manno-lanssens/bild.jpg",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_epilogue-by-manno-lanssens/bild.jpg",
     "url": "https://assistedlab.ch/visual/epilogue-by-manno-lanssens"
   },
   {
@@ -1327,7 +1327,7 @@
     "countries": [
       "United States"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_how-to-die-in-oregon/haystack_rock-_oregon.jpg",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_how-to-die-in-oregon/haystack_rock-_oregon.jpg",
     "url": "https://assistedlab.ch/visual/how-to-die-in-oregon"
   },
   {
@@ -1341,7 +1341,7 @@
     "countries": [
       "France"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_intouchables/screenshot-2024-02-06-at-10.08.17am.png",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_intouchables/screenshot-2024-02-06-at-10.08.17am.png",
     "url": "https://assistedlab.ch/visual/intouchables"
   },
   {
@@ -1356,7 +1356,7 @@
       "Colombia",
       "United States"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/1_textual/0_la-luz-dificil/aria-ai-20250214-watercolor-from-gonzalez-ch2.jpg",
+    "thumbnail": "../_data/_backend-extract/content/1_textual/0_la-luz-dificil/aria-ai-20250214-watercolor-from-gonzalez-ch2.jpg",
     "url": "https://assistedlab.ch/textual/la-luz-dificil"
   },
   {
@@ -1371,7 +1371,7 @@
       "United Kingdom",
       "Switzerland"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_terry-pratchett-choosing-to-die/picture1.jpg",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_terry-pratchett-choosing-to-die/picture1.jpg",
     "url": "https://assistedlab.ch/visual/terry-pratchett-choosing-to-die"
   },
   {
@@ -1385,7 +1385,7 @@
     "countries": [
       "United States"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_you-don-t-know-jack/jack_kevorkian_national_press_club.jpg",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_you-don-t-know-jack/jack_kevorkian_national_press_club.jpg",
     "url": "https://assistedlab.ch/visual/you-don-t-know-jack"
   },
   {
@@ -1399,7 +1399,7 @@
     "countries": [
       "India"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_guzaarish-by-sanjay-leela-bhansaali/mahima-agarwal-twbj2xg-r_w-unsplash.jpg",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_guzaarish-by-sanjay-leela-bhansaali/mahima-agarwal-twbj2xg-r_w-unsplash.jpg",
     "url": "https://assistedlab.ch/visual/guzaarish-by-sanjay-leela-bhansaali"
   },
   {
@@ -1413,7 +1413,7 @@
     "countries": [
       "Italy"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/1_textual/0_accabadora/biasi-c1919-processione.jpg",
+    "thumbnail": "../_data/_backend-extract/content/1_textual/0_accabadora/biasi-c1919-processione.jpg",
     "url": "https://assistedlab.ch/textual/accabadora"
   },
   {
@@ -1428,7 +1428,7 @@
       "Germany",
       "Switzerland"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/1_textual/0_bis-dass-der-tod/bis-dass-der-tod_neu.jpg",
+    "thumbnail": "../_data/_backend-extract/content/1_textual/0_bis-dass-der-tod/bis-dass-der-tod_neu.jpg",
     "url": "https://assistedlab.ch/textual/bis-dass-der-tod"
   },
   {
@@ -1442,7 +1442,7 @@
     "countries": [
       "Colombia"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/1_textual/0_del-otro-lado-del-jardin-by-carlos-framb/uncredited-luzmilaehijos-radio_ambulante-2015.jpg",
+    "thumbnail": "../_data/_backend-extract/content/1_textual/0_del-otro-lado-del-jardin-by-carlos-framb/uncredited-luzmilaehijos-radio_ambulante-2015.jpg",
     "url": "https://assistedlab.ch/textual/del-otro-lado-del-jardin-by-carlos-framb"
   },
   {
@@ -1456,7 +1456,7 @@
     "countries": [
       "Belgium"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_zondag-gaat-het-gebeuren-by-joeri-vlekken/unbenannt.jpg",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_zondag-gaat-het-gebeuren-by-joeri-vlekken/unbenannt.jpg",
     "url": "https://assistedlab.ch/visual/zondag-gaat-het-gebeuren-by-joeri-vlekken"
   },
   {
@@ -1470,7 +1470,7 @@
     "countries": [
       "New Zealand"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_a-good-way-to-die/norfolk_island_philip_island3.jpg",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_a-good-way-to-die/norfolk_island_philip_island3.jpg",
     "url": "https://assistedlab.ch/visual/a-good-way-to-die"
   },
   {
@@ -1484,7 +1484,7 @@
     "countries": [
       "Canada"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_griefwalker/middle-fork-of-the-flathead-river.jpg",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_griefwalker/middle-fork-of-the-flathead-river.jpg",
     "url": "https://assistedlab.ch/visual/griefwalker"
   },
   {
@@ -1499,7 +1499,7 @@
       "Germany",
       "Switzerland"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/1_textual/0_liebe-bis-in-den-tod/bronnen-2.jpg",
+    "thumbnail": "../_data/_backend-extract/content/1_textual/0_liebe-bis-in-den-tod/bronnen-2.jpg",
     "url": "https://assistedlab.ch/textual/liebe-bis-in-den-tod"
   },
   {
@@ -1514,7 +1514,7 @@
       "Germany",
       "Switzerland"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/1_textual/0_tanner-geht-sterbehilfe-ein-mann-plant-seinen-tod/prosinger.jpg",
+    "thumbnail": "../_data/_backend-extract/content/1_textual/0_tanner-geht-sterbehilfe-ein-mann-plant-seinen-tod/prosinger.jpg",
     "url": "https://assistedlab.ch/textual/tanner-geht-sterbehilfe-ein-mann-plant-seinen-tod"
   },
   {
@@ -1528,7 +1528,7 @@
     "countries": [
       "France"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/1_textual/0_lettre-a-d-histoire-d-un-amour/gorz.jpg",
+    "thumbnail": "../_data/_backend-extract/content/1_textual/0_lettre-a-d-histoire-d-un-amour/gorz.jpg",
     "url": "https://assistedlab.ch/textual/lettre-a-d-histoire-d-un-amour"
   },
   {
@@ -1542,7 +1542,7 @@
     "countries": [
       "Switzerland"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/4_performative/0_alices-reise-in-die-schweiz-by-lukas-barfuss/lukas_barfuss._2023-11-15.jpg",
+    "thumbnail": "../_data/_backend-extract/content/4_performative/0_alices-reise-in-die-schweiz-by-lukas-barfuss/lukas_barfuss._2023-11-15.jpg",
     "url": "https://assistedlab.ch/performative/alices-reise-in-die-schweiz-by-lukas-barfuss"
   },
   {
@@ -1556,7 +1556,7 @@
     "countries": [
       "Portugal"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/1_textual/0_as-intermitencias-da-morte/stokes-1908-death_and_the_maiden.png",
+    "thumbnail": "../_data/_backend-extract/content/1_textual/0_as-intermitencias-da-morte/stokes-1908-death_and_the_maiden.png",
     "url": "https://assistedlab.ch/textual/as-intermitencias-da-morte"
   },
   {
@@ -1570,7 +1570,7 @@
     "countries": [
       "Spain"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/1_textual/0_cartas-desde-el-infierno/sampedro-19960319-cartas_efe.jpg",
+    "thumbnail": "../_data/_backend-extract/content/1_textual/0_cartas-desde-el-infierno/sampedro-19960319-cartas_efe.jpg",
     "url": "https://assistedlab.ch/textual/cartas-desde-el-infierno"
   },
   {
@@ -1584,7 +1584,7 @@
     "countries": [
       "France"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/1_textual/0_dies-irae/dies-irae-2.jpg",
+    "thumbnail": "../_data/_backend-extract/content/1_textual/0_dies-irae/dies-irae-2.jpg",
     "url": "https://assistedlab.ch/textual/dies-irae"
   },
   {
@@ -1598,7 +1598,7 @@
     "countries": [
       "Netherlands"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/1_textual/0_door-eigen-hand-zelfmoord-en-de-nabestaanden-by-joost-zwagerman/joost_zwagerman.jpg",
+    "thumbnail": "../_data/_backend-extract/content/1_textual/0_door-eigen-hand-zelfmoord-en-de-nabestaanden-by-joost-zwagerman/joost_zwagerman.jpg",
     "url": "https://assistedlab.ch/textual/door-eigen-hand-zelfmoord-en-de-nabestaanden-by-joost-zwagerman"
   },
   {
@@ -1612,7 +1612,7 @@
     "countries": [
       "Belgium"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/1_textual/0_los-by-tom-naegels/los_image.jpg",
+    "thumbnail": "../_data/_backend-extract/content/1_textual/0_los-by-tom-naegels/los_image.jpg",
     "url": "https://assistedlab.ch/textual/los-by-tom-naegels"
   },
   {
@@ -1626,7 +1626,7 @@
     "countries": [
       "Switzerland"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/1_textual/0_schlemm/schlemm_lexika.jpg",
+    "thumbnail": "../_data/_backend-extract/content/1_textual/0_schlemm/schlemm_lexika.jpg",
     "url": "https://assistedlab.ch/textual/schlemm"
   },
   {
@@ -1640,7 +1640,7 @@
     "countries": [
       "France"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/1_textual/0_je-ne-suis-pas-un-assassin/courtroom-gavel.jpg",
+    "thumbnail": "../_data/_backend-extract/content/1_textual/0_je-ne-suis-pas-un-assassin/courtroom-gavel.jpg",
     "url": "https://assistedlab.ch/textual/je-ne-suis-pas-un-assassin"
   },
   {
@@ -1654,7 +1654,7 @@
     "countries": [
       "Canada"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_manon-le-dernier-droit/picture1.jpg",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_manon-le-dernier-droit/picture1.jpg",
     "url": "https://assistedlab.ch/visual/manon-le-dernier-droit"
   },
   {
@@ -1668,7 +1668,7 @@
     "countries": [
       "Spain"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_mar-adentro/2014_a_ramon_sampedro._praia_das_furnas._porto_do_son._galiza._nacho_costa_beiro-f4.jpg",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_mar-adentro/2014_a_ramon_sampedro._praia_das_furnas._porto_do_son._galiza._nacho_costa_beiro-f4.jpg",
     "url": "https://assistedlab.ch/visual/mar-adentro"
   },
   {
@@ -1682,7 +1682,7 @@
     "countries": [
       "United States"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_million-dollar-baby/women-training-boxing.jpg",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_million-dollar-baby/women-training-boxing.jpg",
     "url": "https://assistedlab.ch/visual/million-dollar-baby"
   },
   {
@@ -1696,7 +1696,7 @@
     "countries": [
       "Netherlands"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_simon-by-eddy-terstall/keizersgracht-reguliersgracht-amsterdam.jpg",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_simon-by-eddy-terstall/keizersgracht-reguliersgracht-amsterdam.jpg",
     "url": "https://assistedlab.ch/visual/simon-by-eddy-terstall"
   },
   {
@@ -1710,7 +1710,7 @@
     "countries": [
       "France"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/1_textual/0_je-vous-demande-le-droit-de-mourir/s-l1600.jpg",
+    "thumbnail": "../_data/_backend-extract/content/1_textual/0_je-vous-demande-le-droit-de-mourir/s-l1600.jpg",
     "url": "https://assistedlab.ch/textual/je-vous-demande-le-droit-de-mourir"
   },
   {
@@ -1724,7 +1724,7 @@
     "countries": [
       "Netherlands"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/1_textual/0_komt-een-vrouw-bij-de-dokter-by-kluun/cinerama_komt_een_vrouw_bij_de_dokter.jpg",
+    "thumbnail": "../_data/_backend-extract/content/1_textual/0_komt-een-vrouw-bij-de-dokter-by-kluun/cinerama_komt_een_vrouw_bij_de_dokter.jpg",
     "url": "https://assistedlab.ch/textual/komt-een-vrouw-bij-de-dokter-by-kluun"
   },
   {
@@ -1738,7 +1738,7 @@
     "countries": [
       "Canada"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_les-invasions-barbares/drip-stand-fluids.jpg",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_les-invasions-barbares/drip-stand-fluids.jpg",
     "url": "https://assistedlab.ch/visual/les-invasions-barbares"
   },
   {
@@ -1752,7 +1752,7 @@
     "countries": [
       "Switzerland"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_exit-by-benjamin-kempf/keller_cover-1.jpg",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_exit-by-benjamin-kempf/keller_cover-1.jpg",
     "url": "https://assistedlab.ch/visual/exit-by-benjamin-kempf"
   },
   {
@@ -1766,7 +1766,7 @@
     "countries": [
       "Belgium"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_chronique-d-une-mort-decidee/camera-j-ml.jpg",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_chronique-d-une-mort-decidee/camera-j-ml.jpg",
     "url": "https://assistedlab.ch/visual/chronique-d-une-mort-decidee"
   },
   {
@@ -1780,7 +1780,7 @@
     "countries": [
       "Netherlands"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/1_textual/0_ik-omhels-je-met-duizend-armen-by-ronald-giphart/giphart_image.jpg",
+    "thumbnail": "../_data/_backend-extract/content/1_textual/0_ik-omhels-je-met-duizend-armen-by-ronald-giphart/giphart_image.jpg",
     "url": "https://assistedlab.ch/textual/ik-omhels-je-met-duizend-armen-by-ronald-giphart"
   },
   {
@@ -1794,7 +1794,7 @@
     "countries": [
       "Belgium"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/1_textual/0_ma-derniere-liberte-journal-d-une-mort-decidee/belgian-senate.jpg",
+    "thumbnail": "../_data/_backend-extract/content/1_textual/0_ma-derniere-liberte-journal-d-une-mort-decidee/belgian-senate.jpg",
     "url": "https://assistedlab.ch/textual/ma-derniere-liberte-journal-d-une-mort-decidee"
   },
   {
@@ -1808,7 +1808,7 @@
     "countries": [
       "Netherlands"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/1_textual/0_het-refrein-is-hein-dagen-uit-een-verpleeghuis-by-bert-keizer/0d634d89-e793-4178-a996-10995a7d41b5.jpg",
+    "thumbnail": "../_data/_backend-extract/content/1_textual/0_het-refrein-is-hein-dagen-uit-een-verpleeghuis-by-bert-keizer/0d634d89-e793-4178-a996-10995a7d41b5.jpg",
     "url": "https://assistedlab.ch/textual/het-refrein-is-hein-dagen-uit-een-verpleeghuis-by-bert-keizer"
   },
   {
@@ -1822,7 +1822,7 @@
     "countries": [
       "Canada"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_a-message-from-sue-rodriguez/1003832196-disc001-file001-frame00180-size-original.jpg",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_a-message-from-sue-rodriguez/1003832196-disc001-file001-frame00180-size-original.jpg",
     "url": "https://assistedlab.ch/visual/a-message-from-sue-rodriguez"
   },
   {
@@ -1836,7 +1836,7 @@
     "countries": [
       "Peru"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/2_visual/0_ana-photographs/piedra-201910-foto_ana_estrada.jpg",
+    "thumbnail": "../_data/_backend-extract/content/2_visual/0_ana-photographs/piedra-201910-foto_ana_estrada.jpg",
     "url": "https://assistedlab.ch/visual/ana-photographs"
   },
   {
@@ -1850,7 +1850,7 @@
     "countries": [
       "Peru"
     ],
-    "thumbnail": "../../Projects/assisted-map/backend-extract/content/1_textual/0_ana-blog/piedra-2019-foto_estrada.jpg",
+    "thumbnail": "../_data/_backend-extract/content/1_textual/0_ana-blog/piedra-2019-foto_estrada.jpg",
     "url": "https://assistedlab.ch/textual/ana-blog"
   }
 ]

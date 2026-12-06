@@ -10,6 +10,8 @@ const CONTEXT_PATH = path.join(__dirname, '../../_data/legal_contexts.csv');
 const GEO_PATH  = path.join(__dirname, '../_data/world_joined.geojson');
 const OUT_PATH  = path.join(__dirname, '../_data/archive.json');
 
+const idKey = value => String(value || '').trim().toLowerCase();
+
 function parseCSV(text) {
   const rows = []; let row = [], field = '', inQuote = false;
   for (let i = 0; i < text.length; i++) {
@@ -49,12 +51,13 @@ contextRows.forEach(row => {
     text: row.leg_text || null,
     link: row.leg_link || null,
   };
-  if (!contextsByEntry.has(row.entry_id)) contextsByEntry.set(row.entry_id, []);
-  contextsByEntry.get(row.entry_id).push(context);
+  const key = idKey(row.entry_id);
+  if (!contextsByEntry.has(key)) contextsByEntry.set(key, []);
+  contextsByEntry.get(key).push(context);
 });
 
 const archive = rows.map(r => {
-  const legalContexts = (contextsByEntry.get(r.entry_id) || [])
+  const legalContexts = (contextsByEntry.get(idKey(r.entry_id)) || [])
     .sort((a, b) => a.order - b.order);
   const countries = [...new Set(legalContexts
     .map(context => context.country)

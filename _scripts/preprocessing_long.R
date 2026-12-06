@@ -6,6 +6,11 @@ library(rnaturalearth)
 library(rnaturalearthdata)
 library(jsonlite)
 
+google_credentials <- Sys.getenv("GOOGLE_APPLICATION_CREDENTIALS")
+if (nzchar(google_credentials)) {
+  gs4_auth(path = google_credentials)
+}
+
 ## google sheet laden (LONG format, multiple sheets: world, us_states, canada_states, australia_states)
 sheet_url <- "https://docs.google.com/spreadsheets/d/1SxoLLX0InFR77yiANsrf-n-ai-oy9QmiPh5p7nU-lr8/edit"
 
@@ -30,8 +35,8 @@ for (nm in c("df_world_long", "df_us_long", "df_ca_long", "df_au_long")) {
 
 ## ---- shared constants ----
 
-# leg_types that count toward "current" legal status (proposals don't confer status;
-# "none" does count — e.g. a dated "no specific law, status unclear" entry)
+# Only these leg_types determine "current" legal status; all others stay in the
+# history but do not count (including proposals and "federal"/"regional" entries).
 current_leg_types <- c("law", "amendment", "court ruling", "none")
 
 # standardize ad_type naming: "Assisted Dying" (source data) -> "Assisted Suicide" (map legend)
@@ -48,7 +53,7 @@ process_long_sheet <- function(df) {
   df <- df %>% mutate(ad_type = standardize_ad_type(ad_type))
 
   ## 1. CURRENT status per jurisdiction x ad_type
-  ##    - ignore leg_type == "proposal" rows (they don't confer current status)
+  ##    - use only current_leg_types; other types remain in history, not status
   ##    - take the row with the latest year
   ##    - fall back to an undated row's status if that's all there is
   ##      (e.g. a bare "status = 2 / unclear" assignment with no specific law attached)
@@ -60,7 +65,7 @@ process_long_sheet <- function(df) {
     select(jurisdiction, ad_type, status)
 
   undated_status <- df %>%
-    filter(is.na(year), !is.na(status)) %>%
+    filter(leg_type %in% current_leg_types, is.na(year), !is.na(status)) %>%
     distinct(jurisdiction, ad_type, status)
 
   current_status <- bind_rows(dated_status, undated_status) %>%

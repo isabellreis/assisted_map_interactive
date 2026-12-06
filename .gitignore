@@ -1,12 +1,16 @@
 # Source data — not for version control
 _data/*.xlsx
 _data/research/
+# Kirby content is downloaded during the build and included in the Pages artifact.
+_data/kirby/
 # Kirby backend export — local source content
 backend-extract/
 _backend-extract/
 # Notes - Claude handovers, instructions, backend extract 
 _notes/
 notes/
+# Generated from the CARTO_TILE_API_KEY secret during local/build setup.
+config.js
 # Brand fonts — proprietary, not for version control
 _assets/fonts/
 ### Java ###

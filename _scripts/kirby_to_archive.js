@@ -1,14 +1,13 @@
-// Reads Kirby content files -> data/archive.json
-// Run: node scripts/kirby_to_archive.js  (from project root)
-// Re-run whenever the backend content changes.
+// Builds _data/archive.json from the Kirby content synced into _data/kirby/content.
+// Run: node _scripts/kirby_to_archive.js  (from the map project root)
 
 'use strict';
 const fs   = require('fs');
 const path = require('path');
 
-const CONTENT_DIR = path.join(__dirname, '../backend-extract/content');
-const GEO_PATH    = path.join(__dirname, '../data/world_joined.geojson');
-const OUT_PATH    = path.join(__dirname, '../data/archive.json');
+const CONTENT_DIR = path.join(__dirname, '../_data/kirby/content');
+const GEO_PATH    = path.join(__dirname, '../_data/world_joined.geojson');
+const OUT_PATH    = path.join(__dirname, '../_data/archive.json');
 
 // type folder prefix -> URL slug
 const TYPE_SLUG = {
@@ -68,6 +67,10 @@ geo.features.forEach(f => {
   }
 });
 
+if (!fs.existsSync(CONTENT_DIR)) {
+  throw new Error(`Kirby content not found at ${CONTENT_DIR}; run _scripts/sync_kirby.js first.`);
+}
+
 // ---- Parse all entries ----
 const archive = [];
 
@@ -94,10 +97,10 @@ for (const typeFolder of Object.keys(TYPE_SLUG)) {
       ? categoryByCountry[countries[0]] || null
       : null;
 
-    // thumbnail: relative path from Outputs/assisted-map/ to the image file
+    // Thumbnail URL relative to the map page.
     const imgFile  = findImage(entryDir, entrySlug);
     const thumbRel = imgFile
-      ? `../../Projects/assisted-map/backend-extract/content/${typeFolder}/${entryFolder}/${imgFile}`
+      ? `_data/kirby/content/${[typeFolder, entryFolder, imgFile].map(encodeURIComponent).join('/')}`
       : null;
 
     archive.push({
@@ -115,11 +118,15 @@ for (const typeFolder of Object.keys(TYPE_SLUG)) {
   }
 }
 
+if (archive.length === 0) {
+  throw new Error(`No Kirby entries found in ${CONTENT_DIR}; refusing to write an empty archive.`);
+}
+
 // Sort by year desc, then title
 archive.sort((a, b) => (b.year || 0) - (a.year || 0) || (a.title || '').localeCompare(b.title || ''));
 
 fs.writeFileSync(OUT_PATH, JSON.stringify(archive, null, 2));
-console.log(`wrote ${archive.length} entries`);
+console.log(`wrote ${archive.length} entries to ${OUT_PATH}`);
 
 // Distribution summary
 const dist = {};

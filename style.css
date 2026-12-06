@@ -1,39 +1,8 @@
-@font-face {
-  font-family: 'Mog08-Reg';
-  src: url('assets/fonts/Mog08-Reg.woff2') format('woff2');
-  font-weight: 400;
-  font-style: normal;
-}
-@font-face {
-  font-family: 'MogMo08-Reg';
-  src: url('assets/fonts/MogMo08-Reg.woff2') format('woff2');
-  font-weight: 400;
-  font-style: normal;
-}
-@font-face {
-  font-family: 'Signifier';
-  src: url('assets/fonts/signifier-regular.woff2') format('woff2');
-  font-weight: 400;
-  font-style: normal;
-}
-@font-face {
-  font-family: 'Signifier';
-  src: url('assets/fonts/signifier-regular-italic.woff2') format('woff2');
-  font-weight: 400;
-  font-style: italic;
-}
-@font-face {
-  font-family: 'RapidST';
-  src: url('assets/fonts/RapidST_Bold.woff2') format('woff2');
-  font-weight: 700;
-  font-style: normal;
-}
-
 *, *::before, *::after { box-sizing: border-box; }
 
 body {
   margin: 0;
-  font-family: 'Mog08-Reg', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-family: Helvetica, 'Helvetica Neue', Arial, sans-serif;
   height: 100vh;
   overflow: hidden;
   background: #e7e9ed;
@@ -127,8 +96,7 @@ body {
   color: #888;
   margin: 0 0 8px;
   line-height: 1.4;
-  font-style: italic;
-  font-family: 'Signifier', Georgia, serif;
+  font-family: Helvetica, 'Helvetica Neue', Arial, sans-serif;
 }
 
 .legend-gradient-bar {
@@ -158,12 +126,18 @@ body {
   font-size: 12px;
   color: #888;
   line-height: 1.55;
-  font-family: 'Signifier', Georgia, serif;
-  font-style: italic;
+  font-family: Helvetica, 'Helvetica Neue', Arial, sans-serif;
 }
 
 .help-intro {
   margin: 0 0 12px;
+}
+
+.help-last-updated {
+  margin: 0 0 12px;
+  padding: 0 0 12px;
+  border-bottom: 1px solid #dee0e3;
+  color: #888;
 }
 
 .help-defs {
@@ -175,10 +149,8 @@ body {
 }
 
 .help-term {
-  font-style: normal;
-  font-family: 'MogMo08-Reg', 'Courier New', Courier, monospace;
+  font-family: Helvetica, 'Helvetica Neue', Arial, sans-serif;
   font-size: 11px;
-  letter-spacing: -0.05em;
   margin: 0 0 2px;
 }
 
@@ -231,7 +203,7 @@ body {
   margin: 0;
   font-size: 18px;
   font-weight: 700;
-  font-family: 'RapidST', system-ui, sans-serif;
+  font-family: Helvetica, 'Helvetica Neue', Arial, sans-serif;
   color: #363636;
 }
 
@@ -274,11 +246,15 @@ body {
 }
 
 .info-domain {
-  margin-bottom: 16px;
+  margin-bottom: 12px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #dee0e3;
 }
 
 .info-domain:last-child {
   margin-bottom: 0;
+  padding-bottom: 0;
+  border-bottom: none;
 }
 
 .info-domain-header {
@@ -294,6 +270,8 @@ body {
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.07em;
+  padding: 4px 7px;
+  border-radius: 0;
 }
 
 .domain-status-badge {
@@ -314,11 +292,6 @@ body {
 
 .info-entry {
   padding: 6px 0;
-  border-bottom: 1px solid #dee0e3;
-}
-
-.info-entry:last-child {
-  border-bottom: none;
 }
 
 .entry-meta {
@@ -400,9 +373,8 @@ a.entry-label:hover {
   display: flex;
   gap: 15px;
   padding: 15px 20px;
-  font-family: 'MogMo08-Reg', 'Courier New', Courier, monospace;
+  font-family: Helvetica, 'Helvetica Neue', Arial, sans-serif;
   font-size: 12px;
-  letter-spacing: -0.1em;
   color: #fff;
   mix-blend-mode: difference;
 }
@@ -511,7 +483,7 @@ a.entry-label:hover {
   border-radius: 0;
   padding: 4px 9px;
   font-size: 12px;
-  font-family: 'Mog08-Reg', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-family: Helvetica, 'Helvetica Neue', Arial, sans-serif;
   box-shadow: none;
 }
 
