@@ -11,8 +11,37 @@
       "United States",
       "Canada"
     ],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_life-after-by-reid-davenport/life-after-bouvia-legal-team.png",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/visual/life-after-by-reid-davenport"
+  },
+  {
+    "id": "o-dia-em-que-eva-decidiu-morrer",
+    "title": "'O dia em que Eva decidiu morrer' by Adriano Silva",
+    "creator": "Adriano Silva",
+    "description": "After a stroke left her unable to work and dependent on others, a 74-year-old Brazilian philosopher referred to as ‘Eva’ decided to seek an assisted suicide in Switzerland, as the procedure is illegal in Brazil. Her real story forms the core of Adriano Silva’s 2025 book, which mixes journalism with activism to present a panorama of the right-to-die and promote this form of self-determination.",
+    "type": "textual",
+    "year": 2025,
+    "status_context": "Unclear / in debate",
+    "countries": [
+      "Brazil",
+      "Switzerland"
+    ],
+    "thumbnail": null,
+    "url": "https://assistedlab.ch/textual/o-dia-em-que-eva-decidiu-morrer"
+  },
+  {
+    "id": "querida-maldita",
+    "title": "'Querida maldita' by Samara Martínez",
+    "creator": "Samara Martínez",
+    "description": "Since 2023, journalist Samara Martínez has advocated for assisted dying through creative TikTok videos, including her performed reading of a letter addressed to her incurable illness, posted in 2025. By framing her position as a matter of dignity and personal autonomy rather than of giving up on life, she spearheads the ‘Ley Trasciende’ movement to legalize assisted dying in Mexico.",
+    "type": "performative",
+    "year": 2025,
+    "status_context": "Refusal of treatment",
+    "countries": [
+      "Mexico"
+    ],
+    "thumbnail": null,
+    "url": "https://assistedlab.ch/performative/querida-maldita"
   },
   {
     "id": "better-off-dead",
@@ -26,7 +55,7 @@
       "United Kingdom",
       "Canada"
     ],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_better-off-dead/lizcarr.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/visual/better-off-dead"
   },
   {
@@ -40,7 +69,7 @@
     "countries": [
       "India"
     ],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_bhangaar-obsolete-by-sumira-roy/29-sept-2023_film-still-couple-_balcony.png",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/visual/bhangaar-obsolete-by-sumira-roy"
   },
   {
@@ -54,7 +83,7 @@
     "countries": [
       "Colombia"
     ],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_del-otro-lado-del-jardin-by-daniel-posada/aria-ai-20250129.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/visual/del-otro-lado-del-jardin-by-daniel-posada"
   },
   {
@@ -68,7 +97,7 @@
     "countries": [
       "Spain"
     ],
-    "thumbnail": "../_data/_backend-extract/content/1_textual/0_deseenme-un-buen-viaje/montaner-gina_carlos-madrid_80s.jpeg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/textual/deseenme-un-buen-viaje"
   },
   {
@@ -82,7 +111,7 @@
     "countries": [
       "United Kingdom"
     ],
-    "thumbnail": "../_data/_backend-extract/content/1_textual/0_intervals/intervals-front-cover.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/textual/intervals"
   },
   {
@@ -92,13 +121,13 @@
     "description": "Gilda, a Brazilian immigrant in Portugal, has an inoperable cancer and wants to die. After various failed suicide attempts, she joins the sketchy group Joy Transition International and meets Amadeu, a young undertaker who also wants to die. Their search for a peaceful death is the plot of this comedy that ends in Spain, where a doctor is willing to bend the euthanasia bureaucracies for immigrants.",
     "type": "visual",
     "year": 2024,
-    "status_context": "Euthanasia",
+    "status_context": "Refusal of treatment",
     "countries": [
       "Portugal",
       "Spain",
       "Brazil"
     ],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_sonhar-com-leoes/rousseau-1897-la_bohe-mienne_endormie.jpeg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/visual/sonhar-com-leoes"
   },
   {
@@ -112,7 +141,7 @@
     "countries": [
       "United States"
     ],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_the-room-next-door/the-room-next-door.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/visual/the-room-next-door"
   },
   {
@@ -126,7 +155,7 @@
     "countries": [
       "United Kingdom"
     ],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_truelove/geograph-2774687-by-chris-talbot.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/visual/truelove"
   },
   {
@@ -140,7 +169,7 @@
     "countries": [
       "Netherlands"
     ],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_witte-flits/geert-bonstra.png",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/visual/witte-flits"
   },
   {
@@ -150,12 +179,12 @@
     "description": "After the Brazilian poet and philosopher Antonio Cicero received a medically assisted death in Switzerland in 2024, multiple news sources reproduced his goodbye letter, in which the writer explains the reasons for ending his life. Cicero’s letter struck a nerve with Brazilian society, revealing the need to discuss the ethics and legality of self-determination in death in Brazil.",
     "type": "textual",
     "year": 2024,
-    "status_context": "Refusal of treatment",
+    "status_context": "Unclear / in debate",
     "countries": [
       "Brazil",
       "Switzerland"
     ],
-    "thumbnail": "../_data/_backend-extract/content/1_textual/0_goodbye-letter/cerchiaro-2017-cicero.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/textual/goodbye-letter"
   },
   {
@@ -165,11 +194,11 @@
     "description": "After a legal battle to ratify her right to refuse treatment, María Benito had her artificial vital support systems removed and died, becoming the second person in Peru to win a constitutional appeal for the right to die. Benito’s last words, communicated via a device that tracked her eye movements, were first shared on social media and then reported by multiple news sources.",
     "type": "textual",
     "year": 2024,
-    "status_context": "Euthanasia",
+    "status_context": "Refusal of treatment",
     "countries": [
       "Peru"
     ],
-    "thumbnail": "../_data/_backend-extract/content/1_textual/0_the-last-words-of-maria-benito/aria-ai-20250411-benito-last_words.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/textual/the-last-words-of-maria-benito"
   },
   {
@@ -183,7 +212,7 @@
     "countries": [
       "Canada"
     ],
-    "thumbnail": "../_data/_backend-extract/content/1_textual/0_a-good-death/three-dancers-in-ukrainian-dress.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/textual/a-good-death"
   },
   {
@@ -193,11 +222,11 @@
     "description": "Eufrasia Vela cares so well for the affluent elderly in Lima, that they start asking her to assist in their deaths – and the ensuing dilemmas propel Gustavo Rodríguez’s novel ‘Cien cuyes’. Approaching the problem of loneliness in aging societies with humour and without judgement, the novel has sparked debate on assisted dying at the nexus of class, caregiving, and community.",
     "type": "textual",
     "year": 2023,
-    "status_context": "Euthanasia",
+    "status_context": "Refusal of treatment",
     "countries": [
       "Peru"
     ],
-    "thumbnail": "../_data/_backend-extract/content/1_textual/0_cien-cuyes/aria-ai-20250502-martita.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/textual/cien-cuyes"
   },
   {
@@ -211,7 +240,7 @@
     "countries": [
       "Germany"
     ],
-    "thumbnail": "../_data/_backend-extract/content/1_textual/0_ein-mann-seiner-zeit-by-roswitha-quadflieg/bild-quadflieg.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/textual/ein-mann-seiner-zeit-by-roswitha-quadflieg"
   },
   {
@@ -225,7 +254,7 @@
     "countries": [
       "Canada"
     ],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_is-it-too-easy-to-die-in-canada/screenshot-from-doc.png",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/visual/is-it-too-easy-to-die-in-canada"
   },
   {
@@ -240,7 +269,7 @@
       "Argentina",
       "Spain"
     ],
-    "thumbnail": "../_data/_backend-extract/content/1_textual/0_mala-carne/aria-ai-20250513-que_quiso_decir.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/textual/mala-carne"
   },
   {
@@ -254,7 +283,7 @@
     "countries": [
       "Belgium"
     ],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_marieke-addicted-to-life-by-pola-rapaport/cristo_redentor.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/visual/marieke-addicted-to-life-by-pola-rapaport"
   },
   {
@@ -268,7 +297,7 @@
     "countries": [
       "Canada"
     ],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_the-leave-taking/the-leave-taking-ruth-steinberg-photographs_-www.ruthsteinbergphotographs.com.png",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/visual/the-leave-taking"
   },
   {
@@ -282,7 +311,7 @@
     "countries": [
       "Canada"
     ],
-    "thumbnail": "../_data/_backend-extract/content/1_textual/0_when-my-doctor-offered-to-help-me-take-my-life/vanitas-still-life-min.jpeg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/textual/when-my-doctor-offered-to-help-me-take-my-life"
   },
   {
@@ -296,7 +325,7 @@
     "countries": [
       "Canada"
     ],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_all-is-beauty-the-most-beautiful-exit/picture1.png",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/visual/all-is-beauty-the-most-beautiful-exit"
   },
   {
@@ -310,7 +339,7 @@
     "countries": [
       "New Zealand"
     ],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_esther-s-story/pexels-lucasandrade-20340269.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/visual/esther-s-story"
   },
   {
@@ -325,7 +354,7 @@
       "United States",
       "Switzerland"
     ],
-    "thumbnail": "../_data/_backend-extract/content/1_textual/0_in-love-a-memoir-of-love-and-loss/zurich-scenery-by-quasuo.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/textual/in-love-a-memoir-of-love-and-loss"
   },
   {
@@ -339,7 +368,7 @@
     "countries": [
       "United States"
     ],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_last-flight-home/screenshot-2023-12-18-at-11.28.25-am.png",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/visual/last-flight-home"
   },
   {
@@ -353,7 +382,7 @@
     "countries": [
       "Canada"
     ],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_maid-in-canada/calgary-downtown-skyline-by-msvg_-maid-in-canada.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/visual/maid-in-canada"
   },
   {
@@ -367,7 +396,7 @@
     "countries": [
       "Canada"
     ],
-    "thumbnail": "../_data/_backend-extract/content/1_textual/0_obituary-of-sathya-dhara-kovac/kovac_image_v1.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/textual/obituary-of-sathya-dhara-kovac"
   },
   {
@@ -377,11 +406,11 @@
     "description": "In a dystopian scenario, the Japanese government initiates Plan 75, and all citizens over 75 are given the option to be euthanized in exchange for 100’000 Yen to alleviate the socio-economic burden from an ageing population. The film follows elders and administrators of Plan 75 as they go through the steps of offering and accepting the plan.",
     "type": "visual",
     "year": 2022,
-    "status_context": "Illegal",
+    "status_context": "Unclear / in debate",
     "countries": [
       "Japan"
     ],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_plan-75/picture_plan75_ai.png",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/visual/plan-75"
   },
   {
@@ -395,7 +424,7 @@
     "countries": [
       "Canada"
     ],
-    "thumbnail": "../_data/_backend-extract/content/1_textual/0_the-last-doctor-lessons-in-living-from-the-front-lines-of-medical-assistance-in-dying/image-the-last-doctor.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/textual/the-last-doctor-lessons-in-living-from-the-front-lines-of-medical-assistance-in-dying"
   },
   {
@@ -409,7 +438,7 @@
     "countries": [
       "Canada"
     ],
-    "thumbnail": "../_data/_backend-extract/content/1_textual/0_this-is-assisted-dying/41432796971_edfe000f48_o.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/textual/this-is-assisted-dying"
   },
   {
@@ -423,7 +452,7 @@
     "countries": [
       "Ecuador"
     ],
-    "thumbnail": "../_data/_backend-extract/content/1_textual/0_ti-si-what-ti-si/roldan-2024-en_su_habitacion_junto_a_sus_amigas-ig.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/textual/ti-si-what-ti-si"
   },
   {
@@ -433,11 +462,11 @@
     "description": "Sandra, a single mother of an eight-year-old daughter, accompanies her father through his care after being afflicted with a neurodegenerative disease. The film shows her father’s rapidly deteriorating state and the difficulties posed for the family as he ceases to recognize his family members or surroundings.",
     "type": "visual",
     "year": 2022,
-    "status_context": "Refusal of treatment",
+    "status_context": "Euthanasia",
     "countries": [
       "France"
     ],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_un-beau-matin/picture1.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/visual/un-beau-matin"
   },
   {
@@ -451,21 +480,21 @@
     "countries": [
       "Canada"
     ],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_sophia-s-video-statement/warrnambool-city-council_wheelchair-accessible.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/visual/sophia-s-video-statement"
   },
   {
     "id": "bill-c7-an-overview-of-available-help",
     "title": "'Bill C7: An Overview of Available Help' by Jane Shi",
     "creator": "Jane Shi",
-    "description": "In a 10-word poem entitled ‘Bill C7: An Overview of Available Help’, Jane Shi responds critically to the extension of Canada’s medical assistance in dying regime to include people whose death is not reasonably foreseeable, but who nevertheless have a serious medical condition.",
+    "description": "In a 10-word erasure poem entitled ‘Bill C7: An Overview of Available Help’, Jane Shi responds critically to the extension of Canada’s medical assistance in dying regime to include people whose death is not reasonably foreseeable, but who nevertheless have a serious medical condition.",
     "type": "textual",
     "year": 2021,
     "status_context": null,
     "countries": [
       "Canada"
     ],
-    "thumbnail": "../_data/_backend-extract/content/1_textual/0_bill-c7-an-overview-of-available-help/picture1.png",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/textual/bill-c7-an-overview-of-available-help"
   },
   {
@@ -475,11 +504,11 @@
     "description": "In 2021, Florencia Salgueiro wrote a viral social-media thread about her father Pablo, who slowly died from ALS while wishing he could access euthanasia. Florencia became the visible face of the pro-euthanasia movement in Uruguay, the first Latin-American country to carry out a comprehensive euthanasia reform – and Florencia’s thread would become part of the parliamentary records.",
     "type": "textual",
     "year": 2021,
-    "status_context": null,
+    "status_context": "Euthanasia",
     "countries": [
       "Uruguay"
     ],
-    "thumbnail": "../_data/_backend-extract/content/1_textual/0_hace-un-ano-murio-mi-padre/strudwick-1885-a_golden_thread.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/textual/hace-un-ano-murio-mi-padre"
   },
   {
@@ -493,7 +522,7 @@
     "countries": [
       "Belgium"
     ],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_les-mots-de-la-fin/52449611517_7b5a51eaef_o.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/visual/les-mots-de-la-fin"
   },
   {
@@ -503,11 +532,11 @@
     "description": "Through succinct scenes and tableaux, this short film produced by the Portuguese anti-euthanasia group ‘Stop eutanásia’ casts euthanasia as the antithesis to hope, encouraging viewers to ‘say yes to life.’ It was circulated on social media amidst increasing debates in Portugal about legalizing euthanasia in 2021.",
     "type": "visual",
     "year": 2021,
-    "status_context": "Euthanasia",
+    "status_context": "Refusal of treatment",
     "countries": [
       "Portugal"
     ],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_o-sentido-da-vida/screenshot-2024-02-16-at-10.26.10pm.png",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/visual/o-sentido-da-vida"
   },
   {
@@ -517,12 +546,12 @@
     "description": "Following a transient ischemic attack, André Bernheim, the father of novelist Emmanuèle Bernheim, asks his daughter to help him end his life. This film adaptation of Bernheim's novel follows Emmanuèle and her sister, Pascale, as they come to terms with their father’s decision and try to navigate the complex legalities that surround assisted dying for French citizens in Switzerland.",
     "type": "visual",
     "year": 2021,
-    "status_context": "Refusal of treatment",
+    "status_context": "Euthanasia",
     "countries": [
       "France",
       "Switzerland"
     ],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_tout-s-est-bien-passe/natural-switzerland.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/visual/tout-s-est-bien-passe"
   },
   {
@@ -536,7 +565,7 @@
     "countries": [
       "Italy"
     ],
-    "thumbnail": "../_data/_backend-extract/content/1_textual/0_trascolorare/caravaggio-c1600-vocazione_di_san_matteo-det.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/textual/trascolorare"
   },
   {
@@ -550,7 +579,7 @@
     "countries": [
       "Colombia"
     ],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_noticias-caracol-interview/sepulveda-20220122-eespectador-ncaracol.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/visual/noticias-caracol-interview"
   },
   {
@@ -564,7 +593,7 @@
     "countries": [
       "Belgium"
     ],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_all-of-us-by-willem-wallyn/untitled-artwork-generated-based-on-photography-all-of-us-by-elic-de-mildt.png",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/visual/all-of-us-by-willem-wallyn"
   },
   {
@@ -578,7 +607,7 @@
     "countries": [
       "Germany"
     ],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_gott-von-ferdinand-von-schirach/an-empty-ethics-council.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/visual/gott-von-ferdinand-von-schirach"
   },
   {
@@ -592,7 +621,7 @@
     "countries": [
       "Germany"
     ],
-    "thumbnail": "../_data/_backend-extract/content/4_performative/0_gott-ein-theaterstuck/meeting-of-an-ethics-council-on-a-theatre-stage.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/performative/gott-ein-theaterstuck"
   },
   {
@@ -606,7 +635,7 @@
     "countries": [
       "Switzerland"
     ],
-    "thumbnail": "../_data/_backend-extract/content/1_textual/0_muttertag/adobestock_550676106.jpeg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/textual/muttertag"
   },
   {
@@ -620,7 +649,7 @@
     "countries": [
       "United Kingdom"
     ],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_supernova/picture1.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/visual/supernova"
   },
   {
@@ -634,7 +663,7 @@
     "countries": [
       "Russia"
     ],
-    "thumbnail": "../_data/_backend-extract/content/1_textual/0_alisa-pokupaet-smert/adobestock_677926942.jpeg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/textual/alisa-pokupaet-smert"
   },
   {
@@ -648,7 +677,7 @@
     "countries": [
       "Canada"
     ],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_audrey-parker-s-last-message-to-canadians/screenshot-2024-01-21-at-4.52.08pm.png",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/visual/audrey-parker-s-last-message-to-canadians"
   },
   {
@@ -662,7 +691,7 @@
     "countries": [
       "United States"
     ],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_blackbird/picture1.png",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/visual/blackbird"
   },
   {
@@ -677,7 +706,7 @@
       "Spain",
       "Argentina"
     ],
-    "thumbnail": "../_data/_backend-extract/content/4_performative/0_celebrare-mi-muerte/forain-1927-court_scene.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/performative/celebrare-mi-muerte"
   },
   {
@@ -691,7 +720,7 @@
     "countries": [
       "United States"
     ],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_this-is-cancer-in-the-end/img_4451.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/visual/this-is-cancer-in-the-end"
   },
   {
@@ -705,7 +734,7 @@
     "countries": [
       "Canada"
     ],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_une-autre-histoire/vue_aerienne_-_riviere_portneuf_et_fleuve_saint-laurent.jpeg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/visual/une-autre-histoire"
   },
   {
@@ -719,7 +748,7 @@
     "countries": [
       "Netherlands"
     ],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_t-is-goed-zo/komargorod_pond_2013_g3.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/visual/t-is-goed-zo"
   },
   {
@@ -733,7 +762,7 @@
     "countries": [
       "Switzerland"
     ],
-    "thumbnail": "../_data/_backend-extract/content/1_textual/0_die-fliegengottin/schertenleib-2.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/textual/die-fliegengottin"
   },
   {
@@ -747,7 +776,7 @@
     "countries": [
       "Switzerland"
     ],
-    "thumbnail": "../_data/_backend-extract/content/1_textual/0_die-gluckssucherin-warum-margrit-schappi-einen-lebensratgeber-schrieb-und-trotzdem-den-freitod-wahlte/ackeret.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/textual/die-gluckssucherin-warum-margrit-schappi-einen-lebensratgeber-schrieb-und-trotzdem-den-freitod-wahlte"
   },
   {
@@ -757,13 +786,15 @@
     "description": "In ‘October,’ Dan gets attached to his coworker Shiuli while waiting for her to recover from a deep coma. During this wait, Dan and Shiuli’s family have multiple conversations about the possibility of ‘pulling the plug.’ ‘October’ subtly broaches the topic of passive euthanasia, and ultimately affirms conventional beliefs held in India about the sacredness of life.",
     "type": "visual",
     "year": 2018,
-    "status_context": null,
-    "countries": [],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_october/rminedaisy-4xclt0sbnec-unsplash-2.jpg",
+    "status_context": "Refusal of treatment",
+    "countries": [
+      "India"
+    ],
+    "thumbnail": null,
     "url": "https://assistedlab.ch/visual/october"
   },
   {
-    "id": "roger-foley-s-audio-recordings",
+    "id": "recordings",
     "title": "'Recordings' by Roger Foley",
     "creator": "Roger Foley",
     "description": "In these audio recordings, Roger Foley discusses medical assistance in dying with staff of the hospital where he lives. In the conversations, hospital staff raise the possibility of medical assistance in dying as Roger, who never mentioned the issue, asserts his need for self-directed funding so he can live in the community.",
@@ -773,8 +804,8 @@
     "countries": [
       "Canada"
     ],
-    "thumbnail": "../_data/_backend-extract/content/3_audio/0_roger-foley-s-audio-recordings/foley_image.jpg",
-    "url": "https://assistedlab.ch/audio/roger-foley-s-audio-recordings"
+    "thumbnail": null,
+    "url": "https://assistedlab.ch/audio/recordings"
   },
   {
     "id": "facebook-posts-and-livestreams-by-fu-ta-jen-and-fu-chun-hao",
@@ -783,12 +814,12 @@
     "description": "Taiwanese broadcaster Fu Ta-Jen, diagnosed with pancreatic cancer, chose to have a physician-assisted death in Switzerland on June 7, 2018, with witnesses present. While there is no existing law regarding assisted dying in Taiwan, his decision sparked societal debate on the right to die, largely fueled by his continuous advocacy on Facebook.",
     "type": "textual",
     "year": 2018,
-    "status_context": "Assisted Suicide",
+    "status_context": "Refusal of treatment",
     "countries": [
       "Taiwan",
       "Switzerland"
     ],
-    "thumbnail": "../_data/_backend-extract/content/1_textual/0_facebook-posts-and-livestreams-by-fu-ta-jen-and-fu-chun-hao/facebook.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/textual/facebook-posts-and-livestreams-by-fu-ta-jen-and-fu-chun-hao"
   },
   {
@@ -802,7 +833,7 @@
     "countries": [
       "Australia"
     ],
-    "thumbnail": "../_data/_backend-extract/content/1_textual/0_after/a-fashion-model-standing-against-tree-trunk-poses-for-a-photo-bf9e52.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/textual/after"
   },
   {
@@ -816,7 +847,7 @@
     "countries": [
       "Canada"
     ],
-    "thumbnail": "../_data/_backend-extract/content/1_textual/0_at-his-own-wake-celebrating-life-and-the-gift-of-death/35721586064_ed51c90205_o.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/textual/at-his-own-wake-celebrating-life-and-the-gift-of-death"
   },
   {
@@ -830,7 +861,7 @@
     "countries": [
       "Australia"
     ],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_fade-to-black-by-jeremy-ervine/1024px-australian_senate_committee_hearing_2008.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/visual/fade-to-black-by-jeremy-ervine"
   },
   {
@@ -840,12 +871,12 @@
     "description": "French author Anne Bert sees the right to choose her own time of death as a fundamental human right, and this is her story of invoking that right by travelling from France to Belgium to receive an assisted death.",
     "type": "textual",
     "year": 2017,
-    "status_context": "Refusal of treatment",
+    "status_context": "Euthanasia",
     "countries": [
       "France",
       "Belgium"
     ],
-    "thumbnail": "../_data/_backend-extract/content/1_textual/0_le-tout-dernier-ete/anne-bert.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/textual/le-tout-dernier-ete"
   },
   {
@@ -855,11 +886,11 @@
     "description": "In 2014, 74-year-old Nelson Golla complied with his wife Neusa’s request to die; Neusa was 72 and being fed through a nasogastric tube at a nursing home. Nelson hugged his wife and placed a homemade bomb between them, which killed Neusa and hurt him. The case is reconstructed by Vitor Hugo Brandalise in this book-length investigation, which fomented a debate about old age and euthanasia in Brazil.",
     "type": "textual",
     "year": 2017,
-    "status_context": "Refusal of treatment",
+    "status_context": "Unclear / in debate",
     "countries": [
       "Brazil"
     ],
-    "thumbnail": "../_data/_backend-extract/content/1_textual/0_o-ultimo-abraco/aria-ai-20250309-brandalise.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/textual/o-ultimo-abraco"
   },
   {
@@ -873,7 +904,7 @@
     "countries": [
       "Switzerland"
     ],
-    "thumbnail": "../_data/_backend-extract/content/4_performative/0_the-sarco-by-philip-nitschke/sarco-image.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/performative/the-sarco-by-philip-nitschke"
   },
   {
@@ -887,7 +918,7 @@
     "countries": [
       "Australia"
     ],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_the-mother-situation/5147482972_84dcde0230_k.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/visual/the-mother-situation"
   },
   {
@@ -901,7 +932,7 @@
     "countries": [
       "Canada"
     ],
-    "thumbnail": "../_data/_backend-extract/content/1_textual/0_by-the-time-your-read-this-i-ll-be-dead-by-john-hofsess/toronto_al_purdy_memorial_01.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/textual/by-the-time-your-read-this-i-ll-be-dead-by-john-hofsess"
   },
   {
@@ -916,7 +947,7 @@
       "Germany",
       "Switzerland"
     ],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_die-letzte-reise/baxmeyer.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/visual/die-letzte-reise"
   },
   {
@@ -930,7 +961,7 @@
     "countries": [
       "Australia"
     ],
-    "thumbnail": "../_data/_backend-extract/content/1_textual/0_dying-a-memoir/4206463498_cf0a1e421c_k.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/textual/dying-a-memoir"
   },
   {
@@ -944,7 +975,7 @@
     "countries": [
       "United Kingdom"
     ],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_how-to-die-simon-s-choice/swiss-air-431942_1920.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/visual/how-to-die-simon-s-choice"
   },
   {
@@ -954,11 +985,11 @@
     "description": "Crossing the street to meet her husband Maurício, in front of the theatre where she stars as dancer, Beatriz is struck by a hit-and-run driver and left tetraplegic. She asks Maurício to help her end her life; he complies and is sent to jail for 7 years. This is a main storyline in ‘Justiça’, a TV series that reignited the debate on assisted death in Brazil, where the practice is illegal.",
     "type": "visual",
     "year": 2016,
-    "status_context": "Refusal of treatment",
+    "status_context": "Unclear / in debate",
     "countries": [
       "Brazil"
     ],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_justica/aria-ai-20250317-dias.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/visual/justica"
   },
   {
@@ -972,7 +1003,7 @@
     "countries": [
       "New Zealand"
     ],
-    "thumbnail": "../_data/_backend-extract/content/1_textual/0_lecretia-s-choice/wellington_high_court_2015.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/textual/lecretia-s-choice"
   },
   {
@@ -986,7 +1017,7 @@
     "countries": [
       "Netherlands"
     ],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_levenseindekliniek/levenseindekliniek.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/visual/levenseindekliniek"
   },
   {
@@ -1001,7 +1032,7 @@
       "United Kingdom",
       "Switzerland"
     ],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_me-before-you/640px-me_before_you.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/visual/me-before-you"
   },
   {
@@ -1015,7 +1046,7 @@
     "countries": [
       "Switzerland"
     ],
-    "thumbnail": "../_data/_backend-extract/content/1_textual/0_suissid/suissid.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/textual/suissid"
   },
   {
@@ -1029,7 +1060,7 @@
     "countries": [
       "Canada"
     ],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_the-death-debate/death-debate-photo-paul-shannon-public-domain.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/visual/the-death-debate"
   },
   {
@@ -1043,7 +1074,7 @@
     "countries": [
       "Australia"
     ],
-    "thumbnail": "../_data/_backend-extract/content/1_textual/0_the-easy-way-out/royal._hosp.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/textual/the-easy-way-out"
   },
   {
@@ -1059,7 +1090,7 @@
       "Ecuador",
       "Venezuela"
     ],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_translucido/hectonichus-2009-danaus_plexippus_chrysalis.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/visual/translucido"
   },
   {
@@ -1073,7 +1104,7 @@
     "countries": [
       "United States"
     ],
-    "thumbnail": "../_data/_backend-extract/content/1_textual/0_wild-and-precious-life-a-mother-s-love-by-deborah-ziegler/california_state_capitol_from_capitol_mall_-_sacramento_-26429122855.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/textual/wild-and-precious-life-a-mother-s-love-by-deborah-ziegler"
   },
   {
@@ -1087,7 +1118,7 @@
     "countries": [
       "New Zealand"
     ],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_gina/bed-in-a-dark-room.png",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/visual/gina"
   },
   {
@@ -1101,7 +1132,7 @@
     "countries": [
       "Canada"
     ],
-    "thumbnail": "../_data/_backend-extract/content/3_audio/0_in-the-presence-of-a-spoon/karin-wells-blog-headline.jpeg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/audio/in-the-presence-of-a-spoon"
   },
   {
@@ -1115,7 +1146,7 @@
     "countries": [
       "Australia"
     ],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_last-cab-to-darwin/outback-7529972_1280.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/visual/last-cab-to-darwin"
   },
   {
@@ -1125,12 +1156,26 @@
     "description": "In this short text, Vincent Lambert’s former physician, Éric Kariger, shares his version of the events that led to the ‘Vincent Lambert affair’, a legal and media storm that followed the decision to withdraw the interventions that were artificially sustaining Vincent’s life. In question-and-answer format, the text presents Kariger's truth, seeking to clear his name in the courts of public opinion.",
     "type": "textual",
     "year": 2015,
-    "status_context": "Refusal of treatment",
+    "status_context": "Euthanasia",
     "countries": [
       "France"
     ],
-    "thumbnail": "../_data/_backend-extract/content/1_textual/0_ma-verite-sur-l-affaire-vincent-lambert-by-eric-kariger/cedh_affaire_vincent_lambert_strasbourg_5_juin_2015-1.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/textual/ma-verite-sur-l-affaire-vincent-lambert-by-eric-kariger"
+  },
+  {
+    "id": "pension-babilonia",
+    "title": "'Pensión Babilonia' by Adolfo Macías Huerta",
+    "creator": "Adolfo Macías Huerta",
+    "description": "Macías Huerta’s ‘Pensión Babilonia’ uses a split narrative to explore grief and ethics through an assisted-suicide society: while Laura loses her grasp of reality after her daughter’s death, her husband Dante dives into the challenge of rebranding the secret group. Portraying media manipulation and the spectacle of death, the novel won a 2013 prize from Ecuador’s Ministry of Culture.",
+    "type": "textual",
+    "year": 2015,
+    "status_context": "Euthanasia",
+    "countries": [
+      "Ecuador"
+    ],
+    "thumbnail": null,
+    "url": "https://assistedlab.ch/textual/pension-babilonia"
   },
   {
     "id": "winter-in-gloster-huis-by-vonne-van-der-meer",
@@ -1143,8 +1188,22 @@
     "countries": [
       "Netherlands"
     ],
-    "thumbnail": "../_data/_backend-extract/content/1_textual/0_winter-in-gloster-huis-by-vonne-van-der-meer/cover.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/textual/winter-in-gloster-huis-by-vonne-van-der-meer"
+  },
+  {
+    "id": "video-plea",
+    "title": "Video plea by Valentina Maureira",
+    "creator": "Valentina Maureira",
+    "description": "In 2015, 14-year-old Valentina Maureira self-recorded a video pleading with Chile’s president to authorize her euthanasia, because she was tired of living with cystic fibrosis. The video went viral, drawing a presidential visit, igniting right-to-die debates, and shaping legislative proposals. Yet, the legislative effort stalled, and Chile’s penal code still criminalizes assisted dying.",
+    "type": "visual",
+    "year": 2015,
+    "status_context": "Refusal of treatment",
+    "countries": [
+      "Chile"
+    ],
+    "thumbnail": null,
+    "url": "https://assistedlab.ch/visual/video-plea"
   },
   {
     "id": "dead-at-noon",
@@ -1157,7 +1216,7 @@
     "countries": [
       "Canada"
     ],
-    "thumbnail": "../_data/_backend-extract/content/1_textual/0_dead-at-noon/picture_cmg.png",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/textual/dead-at-noon"
   },
   {
@@ -1171,7 +1230,7 @@
     "countries": [
       "Netherlands"
     ],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_moeders-springen-niet-van-flats-by-elena-lindemans/muntflats_heerenveen.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/visual/moeders-springen-niet-van-flats-by-elena-lindemans"
   },
   {
@@ -1185,7 +1244,7 @@
     "countries": [
       "United States"
     ],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_the-brittany-maynard-story-by-brittany-maynard/brittany-and-charley.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/visual/the-brittany-maynard-story-by-brittany-maynard"
   },
   {
@@ -1200,22 +1259,22 @@
       "Germany",
       "Switzerland"
     ],
-    "thumbnail": "../_data/_backend-extract/content/1_textual/0_arbeit-und-struktur/herrndorf-kreuz_nordufer_herrndorf.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/textual/arbeit-und-struktur"
   },
   {
-    "id": "donald-low-s-plea-for-assisted-suicide",
-    "title": "'In memory of Dr Donald Low' by Canadian Partnership Against Cancer",
+    "id": "in-memory-of-dr-donald-low",
+    "title": "'In memory of Dr. Donald Low' by Canadian Partnership Against Cancer",
     "creator": "Canadian Partnership Against Cancer",
-    "description": "Donald Low, a Canadian physician and microbiologist, records a plea in favour of medical aid in dying after he was diagnosed with a brain tumour.",
+    "description": "In his video-plea for medical aid in dying, filmed 8 days before his passing from a brain-stem tumour, Dr. Donald Low spoke about his worry over a protracted-out process and his frustration with not being able to decide when to die. Released by the Canadian Partnership Against Cancer, his frank testimony was widely cited by lawmakers, leading up to the legalization of MAiD in Canada in 2016.",
     "type": "visual",
     "year": 2013,
     "status_context": null,
     "countries": [
       "Canada"
     ],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_donald-low-s-plea-for-assisted-suicide/road.jpg",
-    "url": "https://assistedlab.ch/visual/donald-low-s-plea-for-assisted-suicide"
+    "thumbnail": null,
+    "url": "https://assistedlab.ch/visual/in-memory-of-dr-donald-low"
   },
   {
     "id": "miele",
@@ -1228,7 +1287,7 @@
     "countries": [
       "Italy"
     ],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_miele/palazzo_don.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/visual/miele"
   },
   {
@@ -1238,11 +1297,11 @@
     "description": "Diagnosed with a severe, neurodegenerative condition, Anne steadily declines into a state of near paralysis, leaving her entirely dependent on her husband, Georges, and the carers he employs. Following ever-increasing pressures on Georges, he makes the snap decision to suffocate his wife, in what is presented as a mercy killing, calling us to question the definition of an assisted death.",
     "type": "visual",
     "year": 2012,
-    "status_context": "Refusal of treatment",
+    "status_context": "Euthanasia",
     "countries": [
       "France"
     ],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_amour/amour.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/visual/amour"
   },
   {
@@ -1256,7 +1315,7 @@
     "countries": [
       "Netherlands"
     ],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_de-goede-dood-by-wannie-de-wijn/carl_schurz_playing_the_piano_for_president_hayes_and_his_family.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/visual/de-goede-dood-by-wannie-de-wijn"
   },
   {
@@ -1266,12 +1325,12 @@
     "description": "Following 18 months in prison, Alain goes to live with his elderly mother, who is living with cancer. Knowing that her cancer is progressing, Alain’s mother decides that she wants to end her life. Although he is initially sceptical, Alain decides to support her decision to end her life and travels with her to Switzerland, where their extremely tumultuous relationship is restored on her deathbed.",
     "type": "visual",
     "year": 2012,
-    "status_context": "Refusal of treatment",
+    "status_context": "Euthanasia",
     "countries": [
       "France",
       "Switzerland"
     ],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_quelques-heures-de-printemps/quelques-heures-de-printemps.png",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/visual/quelques-heures-de-printemps"
   },
   {
@@ -1285,7 +1344,7 @@
     "countries": [
       "Canada"
     ],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_the-life-and-death-of-gloria-taylor/scc-building.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/visual/the-life-and-death-of-gloria-taylor"
   },
   {
@@ -1299,7 +1358,7 @@
     "countries": [
       "Belgium"
     ],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_tot-altijd-by-nic-balthazar/tod-altijd-bild.png",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/visual/tot-altijd-by-nic-balthazar"
   },
   {
@@ -1313,7 +1372,7 @@
     "countries": [
       "Belgium"
     ],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_epilogue-by-manno-lanssens/bild.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/visual/epilogue-by-manno-lanssens"
   },
   {
@@ -1327,7 +1386,7 @@
     "countries": [
       "United States"
     ],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_how-to-die-in-oregon/haystack_rock-_oregon.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/visual/how-to-die-in-oregon"
   },
   {
@@ -1337,11 +1396,11 @@
     "description": "Based on a true story, this film recounts the unlikely friendship between Philippe, a very wealthy, widowed quadriplegic, and his hired caregiver Driss, a young man living in Paris’ poorer suburbs. As they get to know and come to trust one another, each shows the other something of his way of life, rekindling in the process his respective sense of purpose and joie de vivre.",
     "type": "visual",
     "year": 2011,
-    "status_context": "Refusal of treatment",
+    "status_context": "Euthanasia",
     "countries": [
       "France"
     ],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_intouchables/screenshot-2024-02-06-at-10.08.17am.png",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/visual/intouchables"
   },
   {
@@ -1356,7 +1415,7 @@
       "Colombia",
       "United States"
     ],
-    "thumbnail": "../_data/_backend-extract/content/1_textual/0_la-luz-dificil/aria-ai-20250214-watercolor-from-gonzalez-ch2.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/textual/la-luz-dificil"
   },
   {
@@ -1371,7 +1430,7 @@
       "United Kingdom",
       "Switzerland"
     ],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_terry-pratchett-choosing-to-die/picture1.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/visual/terry-pratchett-choosing-to-die"
   },
   {
@@ -1385,7 +1444,7 @@
     "countries": [
       "United States"
     ],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_you-don-t-know-jack/jack_kevorkian_national_press_club.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/visual/you-don-t-know-jack"
   },
   {
@@ -1399,7 +1458,7 @@
     "countries": [
       "India"
     ],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_guzaarish-by-sanjay-leela-bhansaali/mahima-agarwal-twbj2xg-r_w-unsplash.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/visual/guzaarish-by-sanjay-leela-bhansaali"
   },
   {
@@ -1413,7 +1472,7 @@
     "countries": [
       "Italy"
     ],
-    "thumbnail": "../_data/_backend-extract/content/1_textual/0_accabadora/biasi-c1919-processione.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/textual/accabadora"
   },
   {
@@ -1428,7 +1487,7 @@
       "Germany",
       "Switzerland"
     ],
-    "thumbnail": "../_data/_backend-extract/content/1_textual/0_bis-dass-der-tod/bis-dass-der-tod_neu.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/textual/bis-dass-der-tod"
   },
   {
@@ -1442,7 +1501,7 @@
     "countries": [
       "Colombia"
     ],
-    "thumbnail": "../_data/_backend-extract/content/1_textual/0_del-otro-lado-del-jardin-by-carlos-framb/uncredited-luzmilaehijos-radio_ambulante-2015.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/textual/del-otro-lado-del-jardin-by-carlos-framb"
   },
   {
@@ -1456,7 +1515,7 @@
     "countries": [
       "Belgium"
     ],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_zondag-gaat-het-gebeuren-by-joeri-vlekken/unbenannt.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/visual/zondag-gaat-het-gebeuren-by-joeri-vlekken"
   },
   {
@@ -1470,7 +1529,7 @@
     "countries": [
       "New Zealand"
     ],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_a-good-way-to-die/norfolk_island_philip_island3.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/visual/a-good-way-to-die"
   },
   {
@@ -1484,7 +1543,7 @@
     "countries": [
       "Canada"
     ],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_griefwalker/middle-fork-of-the-flathead-river.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/visual/griefwalker"
   },
   {
@@ -1499,7 +1558,7 @@
       "Germany",
       "Switzerland"
     ],
-    "thumbnail": "../_data/_backend-extract/content/1_textual/0_liebe-bis-in-den-tod/bronnen-2.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/textual/liebe-bis-in-den-tod"
   },
   {
@@ -1514,7 +1573,7 @@
       "Germany",
       "Switzerland"
     ],
-    "thumbnail": "../_data/_backend-extract/content/1_textual/0_tanner-geht-sterbehilfe-ein-mann-plant-seinen-tod/prosinger.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/textual/tanner-geht-sterbehilfe-ein-mann-plant-seinen-tod"
   },
   {
@@ -1524,11 +1583,11 @@
     "description": "The social philosopher André Gorz cared for his ill wife Dorine for two decades. In 2007, they took their own lives together. A year earlier, Gorz had published a narrative public love letter to his wife which was subsequently read by both the media and assisted dying interest groups as a farewell letter and explanation of their motivation for suicide.",
     "type": "textual",
     "year": 2006,
-    "status_context": "Refusal of treatment",
+    "status_context": "Euthanasia",
     "countries": [
       "France"
     ],
-    "thumbnail": "../_data/_backend-extract/content/1_textual/0_lettre-a-d-histoire-d-un-amour/gorz.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/textual/lettre-a-d-histoire-d-un-amour"
   },
   {
@@ -1542,7 +1601,7 @@
     "countries": [
       "Switzerland"
     ],
-    "thumbnail": "../_data/_backend-extract/content/4_performative/0_alices-reise-in-die-schweiz-by-lukas-barfuss/lukas_barfuss._2023-11-15.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/performative/alices-reise-in-die-schweiz-by-lukas-barfuss"
   },
   {
@@ -1552,11 +1611,11 @@
     "description": "‘As intermitências da morte’ by Portuguese writer José Saramago explores the economic, political, religious, and ethical questions that would be raised if, suddenly, people stopped dying. Distinguishing between ‘to kill’ and ‘to give death’, this allegorical novel was invoked in the debate on the legalization of assisted dying in Portugal and of orthothanasia in Brazil.",
     "type": "textual",
     "year": 2005,
-    "status_context": "Euthanasia",
+    "status_context": "Refusal of treatment",
     "countries": [
       "Portugal"
     ],
-    "thumbnail": "../_data/_backend-extract/content/1_textual/0_as-intermitencias-da-morte/stokes-1908-death_and_the_maiden.png",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/textual/as-intermitencias-da-morte"
   },
   {
@@ -1570,7 +1629,7 @@
     "countries": [
       "Spain"
     ],
-    "thumbnail": "../_data/_backend-extract/content/1_textual/0_cartas-desde-el-infierno/sampedro-19960319-cartas_efe.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/textual/cartas-desde-el-infierno"
   },
   {
@@ -1580,11 +1639,11 @@
     "description": "Following two extremely difficult years suffering with cancer, artist Alicia D. decides she wants to end her life. With the help of her doctor and a nurse, who is also a love interest, Alicia receives an actively hastened death, beyond the provisions of the 2005 Leonetti Law.",
     "type": "textual",
     "year": 2005,
-    "status_context": "Refusal of treatment",
+    "status_context": "Euthanasia",
     "countries": [
       "France"
     ],
-    "thumbnail": "../_data/_backend-extract/content/1_textual/0_dies-irae/dies-irae-2.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/textual/dies-irae"
   },
   {
@@ -1598,7 +1657,7 @@
     "countries": [
       "Netherlands"
     ],
-    "thumbnail": "../_data/_backend-extract/content/1_textual/0_door-eigen-hand-zelfmoord-en-de-nabestaanden-by-joost-zwagerman/joost_zwagerman.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/textual/door-eigen-hand-zelfmoord-en-de-nabestaanden-by-joost-zwagerman"
   },
   {
@@ -1612,7 +1671,7 @@
     "countries": [
       "Belgium"
     ],
-    "thumbnail": "../_data/_backend-extract/content/1_textual/0_los-by-tom-naegels/los_image.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/textual/los-by-tom-naegels"
   },
   {
@@ -1626,7 +1685,7 @@
     "countries": [
       "Switzerland"
     ],
-    "thumbnail": "../_data/_backend-extract/content/1_textual/0_schlemm/schlemm_lexika.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/textual/schlemm"
   },
   {
@@ -1636,26 +1695,26 @@
     "description": "Dr Frédéric Chaussoy, the intensivist who made the decision to turn off Vincent Humbert’s life support machine, shares his story in this short, powerful text. Blending a first-person account of the events leading up to Vincent’s death with engaged writing and insights from Chaussoy's family, the text is an ardent defence of the doctor’s actions and calls France to do better at accompanying death.",
     "type": "textual",
     "year": 2004,
-    "status_context": "Refusal of treatment",
+    "status_context": "Euthanasia",
     "countries": [
       "France"
     ],
-    "thumbnail": "../_data/_backend-extract/content/1_textual/0_je-ne-suis-pas-un-assassin/courtroom-gavel.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/textual/je-ne-suis-pas-un-assassin"
   },
   {
-    "id": "manon-le-dernier-droit",
-    "title": "'Manon: Le Dernier Droit' by André Saint-Pierre et. al",
-    "creator": "André Saint-Pierre, Benoît Dutrizac, Marie-Josée Lévesque, et al.",
-    "description": "After battling multiple sclerosis for much of her life, Manon Brunelle attempted to take her life herself. After this unsuccessful attempt, the documentary tells the story of why she is choosing to end her life in Switzerland through the organization Dignitas.",
+    "id": "manon",
+    "title": "'Manon' by André St-Pierre et al.",
+    "creator": "André St-Pierre (director), Benoît Dutrizac (interviews), Manon Brunelle (contributor), et al.",
+    "description": "The 2004 TV documentary 'Manon' chronicles the journey of Manon Brunelle, a Canadian citizen living with multiple sclerosis, as she sought assisted suicide in Switzerland. Her story served as a powerful catalyst for public and political discourse on end-of-life care in Québec, influencing the legislative discussions that led to Bill 52 and to legal medical aid in dying in Canada.",
     "type": "visual",
     "year": 2004,
     "status_context": null,
     "countries": [
       "Canada"
     ],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_manon-le-dernier-droit/picture1.jpg",
-    "url": "https://assistedlab.ch/visual/manon-le-dernier-droit"
+    "thumbnail": null,
+    "url": "https://assistedlab.ch/visual/manon"
   },
   {
     "id": "mar-adentro",
@@ -1668,7 +1727,7 @@
     "countries": [
       "Spain"
     ],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_mar-adentro/2014_a_ramon_sampedro._praia_das_furnas._porto_do_son._galiza._nacho_costa_beiro-f4.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/visual/mar-adentro"
   },
   {
@@ -1682,7 +1741,7 @@
     "countries": [
       "United States"
     ],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_million-dollar-baby/women-training-boxing.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/visual/million-dollar-baby"
   },
   {
@@ -1696,7 +1755,7 @@
     "countries": [
       "Netherlands"
     ],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_simon-by-eddy-terstall/keizersgracht-reguliersgracht-amsterdam.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/visual/simon-by-eddy-terstall"
   },
   {
@@ -1706,11 +1765,11 @@
     "description": "Following a life-changing accident, which left Vincent Humbert paraplegic, blind and mute, the young man decided that he wanted to end his life and wrote to the French President in search of help. This text is his story, one of the most significant in the history of the assisted dying debate in France.",
     "type": "textual",
     "year": 2003,
-    "status_context": "Refusal of treatment",
+    "status_context": "Euthanasia",
     "countries": [
       "France"
     ],
-    "thumbnail": "../_data/_backend-extract/content/1_textual/0_je-vous-demande-le-droit-de-mourir/s-l1600.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/textual/je-vous-demande-le-droit-de-mourir"
   },
   {
@@ -1724,7 +1783,7 @@
     "countries": [
       "Netherlands"
     ],
-    "thumbnail": "../_data/_backend-extract/content/1_textual/0_komt-een-vrouw-bij-de-dokter-by-kluun/cinerama_komt_een_vrouw_bij_de_dokter.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/textual/komt-een-vrouw-bij-de-dokter-by-kluun"
   },
   {
@@ -1738,7 +1797,7 @@
     "countries": [
       "Canada"
     ],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_les-invasions-barbares/drip-stand-fluids.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/visual/les-invasions-barbares"
   },
   {
@@ -1752,7 +1811,7 @@
     "countries": [
       "Switzerland"
     ],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_exit-by-benjamin-kempf/keller_cover-1.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/visual/exit-by-benjamin-kempf"
   },
   {
@@ -1766,7 +1825,7 @@
     "countries": [
       "Belgium"
     ],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_chronique-d-une-mort-decidee/camera-j-ml.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/visual/chronique-d-une-mort-decidee"
   },
   {
@@ -1780,7 +1839,7 @@
     "countries": [
       "Netherlands"
     ],
-    "thumbnail": "../_data/_backend-extract/content/1_textual/0_ik-omhels-je-met-duizend-armen-by-ronald-giphart/giphart_image.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/textual/ik-omhels-je-met-duizend-armen-by-ronald-giphart"
   },
   {
@@ -1794,7 +1853,7 @@
     "countries": [
       "Belgium"
     ],
-    "thumbnail": "../_data/_backend-extract/content/1_textual/0_ma-derniere-liberte-journal-d-une-mort-decidee/belgian-senate.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/textual/ma-derniere-liberte-journal-d-une-mort-decidee"
   },
   {
@@ -1808,7 +1867,7 @@
     "countries": [
       "Netherlands"
     ],
-    "thumbnail": "../_data/_backend-extract/content/1_textual/0_het-refrein-is-hein-dagen-uit-een-verpleeghuis-by-bert-keizer/0d634d89-e793-4178-a996-10995a7d41b5.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/textual/het-refrein-is-hein-dagen-uit-een-verpleeghuis-by-bert-keizer"
   },
   {
@@ -1822,7 +1881,7 @@
     "countries": [
       "Canada"
     ],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_a-message-from-sue-rodriguez/1003832196-disc001-file001-frame00180-size-original.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/visual/a-message-from-sue-rodriguez"
   },
   {
@@ -1832,11 +1891,11 @@
     "description": "Between 2019 and 2020, the Peruvian photographer Jessica Alva Piedra collaborated with the psychologist Ana Estrada to portray Estrada’s life with polymyositis and in palliative care. The resulting photos, a testimony to Estrada’s agency to represent her own body while advocating for the right to die, appeared in Estrada’s blog, in a photobook, and in media outlets around the world.",
     "type": "visual",
     "year": -2020,
-    "status_context": "Euthanasia",
+    "status_context": "Refusal of treatment",
     "countries": [
       "Peru"
     ],
-    "thumbnail": "../_data/_backend-extract/content/2_visual/0_ana-photographs/piedra-201910-foto_ana_estrada.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/visual/ana-photographs"
   },
   {
@@ -1846,11 +1905,11 @@
     "description": "From 2019 to 2024, the personal blog of the psychologist Ana Estrada, typed with the one finger she could move, became a focal point of the debate on assisted dying in Peru. A chronicle of Estrada’s life with polymyositis and in palliative care, the blog supported her successful appeal for the right to die, creating a legal precedent in her country and sparking discussion far beyond.",
     "type": "textual",
     "year": -2024,
-    "status_context": "Euthanasia",
+    "status_context": "Refusal of treatment",
     "countries": [
       "Peru"
     ],
-    "thumbnail": "../_data/_backend-extract/content/1_textual/0_ana-blog/piedra-2019-foto_estrada.jpg",
+    "thumbnail": null,
     "url": "https://assistedlab.ch/textual/ana-blog"
   }
 ]

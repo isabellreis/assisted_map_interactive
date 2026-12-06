@@ -6,11 +6,6 @@ library(rnaturalearth)
 library(rnaturalearthdata)
 library(jsonlite)
 
-google_credentials <- Sys.getenv("GOOGLE_APPLICATION_CREDENTIALS")
-if (nzchar(google_credentials)) {
-  gs4_auth(path = google_credentials)
-}
-
 ## google sheet laden (LONG format, multiple sheets: world, us_states, canada_states, australia_states)
 sheet_url <- "https://docs.google.com/spreadsheets/d/1SxoLLX0InFR77yiANsrf-n-ai-oy9QmiPh5p7nU-lr8/edit"
 

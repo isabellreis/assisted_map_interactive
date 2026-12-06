@@ -1,7 +1,7 @@
 # Source data — not for version control
 _data/*.xlsx
 _data/research/
-# Kirby content is downloaded during the build and included in the Pages artifact.
+# Raw FTP sync content, if used locally, must not be committed.
 _data/kirby/
 # Kirby backend export — local source content
 backend-extract/

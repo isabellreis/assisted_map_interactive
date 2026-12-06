@@ -1,4 +1,4 @@
-// Builds _data/archive.json from the Kirby content synced into _data/kirby/content.
+// Builds _data/archive.json from Kirby text files synced from FTP locally.
 // Run: node _scripts/kirby_to_archive.js  (from the map project root)
 
 'use strict';
@@ -41,23 +41,6 @@ function extractOrigins(contextStr) {
   )];
 }
 
-// Find the cover image file in an entry directory (skip test images and .txt sidecar files)
-function findImage(dir, entrySlug) {
-  let files;
-  try { files = fs.readdirSync(dir); } catch { return null; }
-  // prefer an image whose name matches the entry slug
-  const named = files.find(f =>
-    f.startsWith(entrySlug) && /\.(jpg|jpeg|png|webp)$/i.test(f)
-  );
-  if (named) return named;
-  // fall back to any non-test image
-  return files.find(f =>
-    /\.(jpg|jpeg|png|webp)$/i.test(f) &&
-    !f.endsWith('.txt') &&
-    !f.includes('al-test-image')
-  ) || null;
-}
-
 // ---- GeoJSON category lookup ----
 const geo = JSON.parse(fs.readFileSync(GEO_PATH, 'utf8'));
 const categoryByCountry = {};
@@ -68,7 +51,7 @@ geo.features.forEach(f => {
 });
 
 if (!fs.existsSync(CONTENT_DIR)) {
-  throw new Error(`Kirby content not found at ${CONTENT_DIR}; run _scripts/sync_kirby.js first.`);
+  throw new Error(`Locally synced Kirby content not found at ${CONTENT_DIR}; run _scripts/sync_kirby.js first.`);
 }
 
 // ---- Parse all entries ----
@@ -97,12 +80,6 @@ for (const typeFolder of Object.keys(TYPE_SLUG)) {
       ? categoryByCountry[countries[0]] || null
       : null;
 
-    // Thumbnail URL relative to the map page.
-    const imgFile  = findImage(entryDir, entrySlug);
-    const thumbRel = imgFile
-      ? `_data/kirby/content/${[typeFolder, entryFolder, imgFile].map(encodeURIComponent).join('/')}`
-      : null;
-
     archive.push({
       id:             entrySlug,
       title:          fields.title || entrySlug,
@@ -112,7 +89,7 @@ for (const typeFolder of Object.keys(TYPE_SLUG)) {
       year:           fields.year ? parseInt(fields.year) : null,
       status_context: statusContext,
       countries,
-      thumbnail:      thumbRel,
+      thumbnail:      null,
       url:            `https://assistedlab.ch/${typeSlug}/${entrySlug}`,
     });
   }

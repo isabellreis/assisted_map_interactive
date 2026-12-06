@@ -3,8 +3,6 @@ name: Deploy to GitHub Pages
 on:
   push:
     branches: [main]
-  schedule:
-    - cron: '0 6 1 * *'
   workflow_dispatch:
 
 permissions:
@@ -20,38 +18,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
-      - uses: r-lib/actions/setup-r@v2
-        with:
-          use-public-rspm: true
-      - uses: r-lib/actions/setup-r-dependencies@v2
-        with:
-          packages: |
-            any::googlesheets4
-            any::janitor
-            any::tidyverse
-            any::sf
-            any::rnaturalearth
-            any::rnaturalearthdata
-            any::jsonlite
-      - name: Refresh data and build site
-        run: |
-          if [ -z "$GOOGLE_SERVICE_ACCOUNT_JSON" ]; then
-            echo "Missing GOOGLE_SERVICE_ACCOUNT_JSON secret" >&2
-            exit 1
-          fi
-          credentials_file="$RUNNER_TEMP/google-service-account.json"
-          printf '%s' "$GOOGLE_SERVICE_ACCOUNT_JSON" > "$credentials_file"
-          chmod 600 "$credentials_file"
-          export GOOGLE_APPLICATION_CREDENTIALS="$credentials_file"
-          Rscript _scripts/preprocessing_long.R
-          node _scripts/sync_kirby.js
-          node _scripts/kirby_to_archive.js
-          node _scripts/build_config.js
+      - name: Build site config
+        run: node _scripts/build_config.js
         env:
-          GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
-          ASSISTED_KIRBY_FTP_URL: ${{ secrets.ASSISTED_KIRBY_FTP_URL }}
-          ASSISTED_KIRBY_FTP_USER: ${{ secrets.ASSISTED_KIRBY_FTP_USER }}
-          ASSISTED_KIRBY_FTP_PASSWORD: ${{ secrets.ASSISTED_KIRBY_FTP_PASSWORD }}
           CARTO_TILE_API_KEY: ${{ secrets.CARTO_TILE_API_KEY }}
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
