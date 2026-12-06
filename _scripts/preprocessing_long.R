@@ -75,7 +75,16 @@ process_long_sheet <- function(df) {
   ## Illegal outranks Unclear / in debate.
   ## Unclear only appears when status==2 is explicitly present in the data (not as a fallback).
   category_lookup <- current_status %>%
-    pivot_wider(names_from = ad_type, values_from = status) %>%
+    pivot_wider(names_from = ad_type, values_from = status)
+
+  expected_domains <- c("Euthanasia", "Assisted Suicide", "Refusal of Treatment")
+  for (domain in expected_domains) {
+    if (!domain %in% names(category_lookup)) {
+      category_lookup[[domain]] <- rep(NA_real_, nrow(category_lookup))
+    }
+  }
+
+  category_lookup <- category_lookup %>%
     rowwise() %>%
     mutate(
       category = case_when(
@@ -99,9 +108,8 @@ process_long_sheet <- function(df) {
     group_by(jurisdiction) %>%
     summarise(has_proposal = any(leg_type == "proposal", na.rm = TRUE), .groups = "drop")
 
-  ## 4. Nested entries for the info panel: grouped by domain (Euthanasia /
-  ##    Assisted Suicide / Refusal of Treatment), each with its full
-  ##    law/amendment/court ruling/proposal history, ordered oldest -> newest.
+  ## 4. Nested entries for the info panel: grouped by ad_type (including Other),
+  ##    each with its full history, ordered oldest -> newest.
   entries_by_domain <- df %>%
     filter(!is.na(ad_type)) %>%
     arrange(jurisdiction, ad_type, year) %>%

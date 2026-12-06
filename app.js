@@ -27,6 +27,7 @@ const LEGISLATION_CATEGORIES = [
 ];
 
 const DOMAIN_ORDER = ['Euthanasia', 'Assisted Suicide', 'Refusal of Treatment'];
+const INFO_DOMAIN_ORDER = [...DOMAIN_ORDER, 'Other'];
 const CURRENT_LEG_TYPES = new Set(['law', 'amendment', 'court ruling', 'none']);
 
 // ---- State ----
@@ -432,13 +433,14 @@ function showInfoPanel(feature) {
     return;
   }
 
-  DOMAIN_ORDER.forEach(domain => {
+  INFO_DOMAIN_ORDER.forEach(domain => {
     const entries = entries_json[domain];
     if (!entries?.length) return;
 
     const catKey = DOMAIN_TO_CATEGORY[domain] || domain;
     const domainColor = colorFor(catKey);
     const status = currentDomainStatus(entries);
+    const statusLabel = STATUS_LABEL[status];
 
     const section = panel.append('div').attr('class', 'info-domain');
     const domainHeader = section.append('div').attr('class', 'info-domain-header');
@@ -446,12 +448,12 @@ function showInfoPanel(feature) {
       .style('background', domainColor)
       .style('color', badgeTextColor(domainColor))
       .text(domain);
-    if (status != null) {
+    if (statusLabel) {
       const badgeBg = STATUS_BG[status] ?? domainColor;
       domainHeader.append('span').attr('class', 'domain-status-badge')
         .style('background', badgeBg)
         .style('color', badgeTextColor(badgeBg))
-        .text(STATUS_LABEL[status] ?? status);
+        .text(statusLabel);
     }
 
     const list = section.append('ul').attr('class', 'info-entry-list');
