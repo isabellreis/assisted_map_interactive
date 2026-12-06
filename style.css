@@ -207,16 +207,6 @@ body {
   color: #363636;
 }
 
-.category-badge {
-  font-size: 10px;
-  font-weight: 700;
-  color: #363636;
-  padding: 3px 9px;
-  border-radius: 0;
-  white-space: nowrap;
-  letter-spacing: 0.03em;
-}
-
 .info-close {
   margin-left: auto;
   background: none;

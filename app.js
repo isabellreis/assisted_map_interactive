@@ -366,12 +366,16 @@ function currentDomainStatus(entries) {
 
 function stripeCategories(entriesJson) {
   const statuses = DOMAIN_ORDER.map(domain => currentDomainStatus(entriesJson?.[domain]));
-  const legalCategories = statuses
-    .map((status, index) => status === 1 ? DOMAIN_TO_CATEGORY[DOMAIN_ORDER[index]] : null)
-    .filter(Boolean);
-  return legalCategories.length > 1 && statuses.some(status => status != null && status !== 1)
-    ? legalCategories
-    : [];
+  const [euthanasiaStatus, assistedSuicideStatus, refusalStatus] = statuses;
+  if (
+    euthanasiaStatus === 1 &&
+    assistedSuicideStatus != null &&
+    assistedSuicideStatus !== 1 &&
+    refusalStatus === 1
+  ) {
+    return ['Euthanasia', 'Refusal of treatment'];
+  }
+  return [];
 }
 
 function stripePatternFill(categories) {
@@ -411,21 +415,12 @@ function addStatusPatterns() {
 }
 
 const STATUS_LABEL = { 1: 'Legal', 0: 'Illegal', 2: 'Unclear' };
-const STATUS_BG    = { 1: null, 0: COLORS['Illegal'], 2: COLORS['Unclear / in debate'] };
-
 function showInfoPanel(feature) {
-  const { name, category, entries_json } = feature.properties;
+  const { name, entries_json } = feature.properties;
   const panel = d3.select('#info-panel').classed('hidden', false).html('');
 
   const header = panel.append('div').attr('class', 'info-header');
   header.append('h2').attr('class', 'info-title').text(name);
-  if (category) {
-    const bg = colorFor(category);
-    header.append('span').attr('class', 'category-badge')
-      .style('background', bg)
-      .style('color', badgeTextColor(bg))
-      .text(category);
-  }
   header.append('button').attr('class', 'info-close').html('&times;').on('click', clearSelection);
 
   if (!entries_json) {
@@ -449,10 +444,9 @@ function showInfoPanel(feature) {
       .style('color', badgeTextColor(domainColor))
       .text(domain);
     if (statusLabel) {
-      const badgeBg = STATUS_BG[status] ?? domainColor;
       domainHeader.append('span').attr('class', 'domain-status-badge')
-        .style('background', badgeBg)
-        .style('color', badgeTextColor(badgeBg))
+        .style('background', '#dee0e3')
+        .style('color', '#363636')
         .text(statusLabel);
     }
 
